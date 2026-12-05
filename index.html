@@ -152,6 +152,24 @@ h1.hero-motto,.hero-motto{font-family:'Caveat',cursive;font-size:25px;color:#d9b
 .s-label::before{content:'✦';font-size:8px}
 h2.s-title,.s-title{font-family:'Bebas Neue',sans-serif;font-size:40px;letter-spacing:2px;color:var(--text);margin-bottom:26px;line-height:1}
 
+#collaboration.macron-section{padding:clamp(36px,6vw,84px) clamp(20px,7vw,100px);background:radial-gradient(ellipse at top right,#231b10,transparent 58%),#0c0b09}
+.macron-inner{max-width:1320px;margin:auto}
+.macron-label{display:flex;align-items:center;gap:12px;color:#dfb978;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.macron-label::before{content:'';width:26px;height:1px;background:currentColor}
+.macron-title{margin:12px 0;font:400 clamp(38px,6vw,84px)/.98 'Bebas Neue',sans-serif;color:#fff;letter-spacing:.025em}
+.macron-title span{color:#dfb978}
+.macron-copy{max-width:58ch;color:#e3ddd2;font-size:clamp(16px,1.3vw,19px);line-height:1.6}
+.macron-gallery{display:grid;grid-template-columns:6fr 5fr;gap:clamp(12px,2vw,24px);margin-top:24px}
+.macron-gallery figure{display:flex;flex-direction:column;min-width:0;border:1px solid #6c5333;background:#15120e}
+.macron-gallery img{display:block;width:100%;height:clamp(210px,29vw,420px);object-fit:cover}
+.macron-team img{object-position:center 73%}
+.macron-play img{object-position:center 58%}
+.macron-gallery figcaption{padding:12px 15px;color:#f2e7d5;font-size:.9rem;line-height:1.4}
+@media(max-width:640px){
+  .macron-gallery{grid-template-columns:1fr}
+  .macron-gallery img{height:auto;aspect-ratio:3/2}
+}
+
 /* ══════════════════════════════
    HISTOIRE
 ══════════════════════════════ */
@@ -873,6 +891,25 @@ section[id]{scroll-margin-top:86px}
   <!-- TICKER -->
   <div class="ticker"><div class="ticker-inner" id="tick"></div></div>
 
+  <section class="section macron-section" id="collaboration" aria-labelledby="macron-title">
+    <div class="macron-inner">
+      <p class="macron-label"><span class="fr-only">Nouvelle collaboration</span><span class="en-only">New collaboration</span></p>
+      <h2 class="macron-title" id="macron-title">HWBT Academy <span>× Macron</span></h2>
+      <p class="macron-copy fr-only">HWBT Academy collabore avec Macron. Deux moments sur le terrain qui racontent l’académie : le plaisir de jouer ensemble et l’envie de progresser à chaque séance.</p>
+      <p class="macron-copy en-only">HWBT Academy is teaming up with Macron. Two moments on court capture what the academy is about: enjoying the game together and getting better with every session.</p>
+      <div class="macron-gallery">
+        <figure class="macron-team">
+          <img src="assets/img/macron-esprit-equipe.webp" width="960" height="1280" alt="" loading="lazy" decoding="async">
+          <figcaption><span class="fr-only">L’équipe réunie sur le terrain</span><span class="en-only">The team together on court</span></figcaption>
+        </figure>
+        <figure class="macron-play">
+          <img src="assets/img/macron-entrainement.webp" width="1179" height="1022" alt="" loading="lazy" decoding="async">
+          <figcaption><span class="fr-only">En pleine séance de padel</span><span class="en-only">During a padel training session</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- HISTOIRE -->
   <section class="section" id="histoire">
     <div class="s-label reveal fr-only">Mon histoire</div>
@@ -1241,6 +1278,10 @@ function closeMenu(){
 
 // Lang switcher
 const NL_TEXT={
+  "Nouvelle collaboration":"Nieuwe samenwerking",
+  "HWBT Academy collabore avec Macron. Deux moments sur le terrain qui racontent l’académie : le plaisir de jouer ensemble et l’envie de progresser à chaque séance.":"HWBT Academy werkt samen met Macron. Twee momenten op het terrein tonen waar de academie voor staat: samen plezier maken en elke training beter worden.",
+  "L’équipe réunie sur le terrain":"Het team samen op het terrein",
+  "En pleine séance de padel":"Tijdens een padeltraining",
   "Demander des informations":"Informatie aanvragen","Faire le test express →":"Doe de snelle test →","Voir les tarifs":"Bekijk de tarieven",
   "Énergique. Il combine l'énergie du Rouge avec la progression déterminée du Jaune. Sous pression, il réfléchit moins longtemps : il agit. Il construit un match qui gagne en intensité.":"Energiek. Hij combineert de energie van Rood met de vastberaden progressie van Geel. Onder druk denkt hij minder lang: hij handelt. Hij bouwt een match die aan intensiteit wint.","Force tranquille. Il combine la puissance du Rouge et la fiabilité du Vert. Il répond présent dans les moments clés, rassure son partenaire et use l'adversaire par sa solidité.":"Rustige kracht. Hij combineert de kracht van Rood met de betrouwbaarheid van Groen. Hij is aanwezig op sleutelmomenten, stelt zijn partner gerust en put de tegenstander uit met zijn stabiliteit.","Intelligence créative. Il combine l'intuition du Jaune et la précision du Bleu. Il construit des points complexes avec une logique que l'adversaire ne perçoit souvent que trop tard.":"Creatieve intelligentie. Hij combineert de intuïtie van Geel met de precisie van Blauw. Hij bouwt complexe punten met een logica die de tegenstander vaak pas te laat begrijpt.","Résistance totale. Il combine la solidité du Vert et la rigueur du Bleu. Il donne peu de points gratuits, reste stable dans l'échange et pousse l'adversaire à la faute.":"Totale weerstand. Hij combineert de stevigheid van Groen met de discipline van Blauw. Hij geeft weinig gratis punten weg, blijft stabiel in de rally en dwingt de tegenstander tot fouten.","Précision calme. Il combine la constance du Vert et la lecture du Bleu. Il impose son rythme, s'adapte avec patience et gagne grâce à sa régularité tactique.":"Kalme precisie. Hij combineert de constantheid van Groen met het inzicht van Blauw. Hij bepaalt zijn ritme, past zich geduldig aan en wint dankzij zijn tactische regelmaat.","Intelligence créative. Il combine l'analyse du Bleu et la créativité du Jaune. Il voit des solutions que les autres n'imaginent pas et surprend constamment l'adversaire.":"Creatieve intelligentie. Hij combineert de analyse van Blauw met de creativiteit van Geel. Hij ziet oplossingen die anderen niet bedenken en verrast de tegenstander voortdurend.",
   "Tailles et disponibilité sur demande":"Maten en beschikbaarheid op aanvraag","Commander sur WhatsApp":"Bestellen via WhatsApp","Un résumé de séance":"Een samenvatting van de training","Tu repars avec une priorité simple et concrète à travailler.":"Je vertrekt met één eenvoudige en concrete prioriteit om aan te werken.","La promesse HWBT":"De HWBT-belofte","Un coaching structuré, exigeant et bienveillant. La méthode s'adapte au joueur, à son rythme et à ses objectifs — jamais l'inverse.":"Gestructureerde, veeleisende en ondersteunende coaching. De methode past zich aan de speler, zijn tempo en zijn doelen aan — nooit omgekeerd.","Email (facultatif)":"E-mail (optioneel)","Confidentialité":"Privacy",
