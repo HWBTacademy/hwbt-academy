@@ -10,22 +10,34 @@
 <meta property="og:image" content="https://about.macron.com/wp-content/uploads/2026/04/NEWS_MACRON_PADEL_2026_1920x1080.jpg">
 <meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script type="module" src="app.mjs"></script>
+<link rel="stylesheet" href="style.css?v=studio1">
+<script type="module" src="app.mjs?v=studio1"></script>
 </head>
 <body>
 <header><a href="../" aria-label="Retour à HWBT Academy"><img width="112" height="52" src="../assets/img/logo-hwbt-transparent.webp" alt="HWBT Academy"></a><a href="#collection">Collection</a><a href="#finder">Finder</a><a href="#essai">Essai</a></header>
 <div class="preview-notice">Aperçu du Racket Center · Demandes d’essai et de prix par WhatsApp.</div>
 <main>
 <section class="hero">
-  <div><p class="eyebrow">HWBT Academy × Macron · Racket Center</p>
+  <div class="hero-copy"><p class="eyebrow">HWBT Academy × Macron</p>
   <h1>Find your racket.<br><em>Master your game.</em></h1>
   <p>Découvre la gamme Macron Padel et trouve la raquette qui correspond réellement à ton style de jeu.</p>
-  <div class="actions"><a class="primary" href="#finder">Trouver ma raquette</a><a href="#collection">Découvrir la collection</a><a href="#essai">Réserver un essai</a></div>
+  <div class="actions"><a class="primary" href="#finder">Trouver ma raquette ↗</a><a href="#collection">Voir la collection</a><a href="#essai">Demander un essai</a></div>
+  <p class="hero-signature">Hard work beats talent <span>·</span> Argayon, Nivelles</p>
   </div>
-  <div class="hero-photos" id="hero-photos" aria-label="Sélection Macron Padel"></div>
+  <div class="hero-showcase" aria-label="Sélection Macron Padel">
+    <figure class="hero-photos">
+      <img id="feature-photo" src="photos/Elite-Power-II.jpg" alt="Macron Elite Power II" width="1350" height="1350" fetchpriority="high">
+      <figcaption><span>Collection 2026</span><strong id="feature-name">Elite Power II</strong></figcaption>
+    </figure>
+    <div class="feature-controls" id="hero-photos" aria-label="Choisir la raquette en vedette"></div>
+  </div>
 </section>
-<section class="intro"><p class="eyebrow">Hard work beats talent</p><h2>Du conseil au terrain</h2><p>HWBT Academy t’aide à lire les différences entre les modèles, puis à vérifier tes sensations en jeu. Le but : choisir une raquette adaptée à ton padel, pas à une fiche marketing.</p></section>
+<nav class="route-strip" aria-label="Explorer le Racket Center">
+  <a href="#finder"><span>01</span><strong>Trouve ton profil</strong><small>8 questions sur ton jeu</small></a>
+  <a href="#collection"><span>02</span><strong>Compare les modèles</strong><small>7 raquettes Macron</small></a>
+  <a href="#essai"><span>03</span><strong>Passe sur le terrain</strong><small>Demande un essai à Argayon</small></a>
+</nav>
+<section class="intro"><p class="eyebrow">L’accompagnement HWBT</p><h2>Du conseil au terrain</h2><p>HWBT Academy t’aide à lire les différences entre les modèles, puis à vérifier tes sensations en jeu. Le but : choisir une raquette adaptée à ton padel, pas à une fiche marketing.</p></section>
 <section id="collection"><p class="eyebrow">Collection 2026</p><h2>Sept raquettes, des jeux différents</h2>
   <p>Prix publics indicatifs relevés sur <a href="https://www.macron.com/eu/racket-sports-activewear/padel/rackets.html">Macron Europe</a>, hors offre HWBT. Stock et démo à confirmer.</p>
   <div id="filters" class="filters"></div><p id="catalogue-count" role="status"></p><div id="cards" class="cards"></div>

@@ -47,3 +47,54 @@ summary{cursor:pointer;color:var(--bronze)}
 .map-grid img{display:block;width:40px;height:55px;object-fit:contain;margin:auto}
 @media(max-width:720px){.hero{grid-template-columns:1fr}.hero-photos img{max-height:210px}.filters label{flex:1 1 43%}.filters select{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Racket Center — studio produit */
+main>section{padding-inline:max(5vw,calc((100vw - 1380px)/2))}
+header{background:#100f0e}
+header a{text-decoration:none;color:#eee8dd;font-weight:600}
+.preview-notice{background:#1b1712;border-color:#393127}
+.hero{grid-template-columns:1.04fr 1fr;gap:clamp(22px,6vw,90px);background:radial-gradient(ellipse at 74% 40%,#322417,transparent 58%),#100e0c}
+.hero h1{font-size:clamp(3.2rem,7vw,7.6rem);line-height:.89;margin:.19em 0;letter-spacing:0}
+.hero-copy>p:not(.eyebrow){font-size:clamp(1rem,1.5vw,1.25rem)}
+.hero .hero-signature{margin-top:22px;font-size:.73rem!important;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.hero-signature span{color:var(--bronze);margin:0 6px}
+.hero-showcase{min-width:0}
+.hero-photos{display:block;position:relative;margin:0;isolation:isolate;overflow:hidden;border:1px solid #8e7148;border-radius:4px;background:#eeedeb}
+.hero-photos img,.hero-photos img:nth-child(2){width:100%;height:auto;max-height:none;aspect-ratio:1.15;display:block;object-fit:contain;background:none;transform:none;padding:18px 22px 56px}
+.hero-photos::after{content:'';position:absolute;inset:auto 0 0;height:32%;background:linear-gradient(transparent,#100d0ae8);pointer-events:none}
+.hero-photos figcaption{position:absolute;z-index:1;bottom:12px;left:16px;right:16px;display:grid;line-height:1.1}
+.hero-photos figcaption span{color:#f5d399;font-size:.72rem;text-transform:uppercase;letter-spacing:.17em}
+.hero-photos figcaption strong{font:400 clamp(1.7rem,4vw,3rem)/1 'Bebas Neue',sans-serif}
+.feature-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px}
+.feature-controls button{font-size:clamp(.65rem,1.2vw,.86rem);padding:5px}
+.feature-controls button[aria-pressed=true]{background:#dfb978;color:#211608}
+.route-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-inline:max(5vw,calc((100vw - 1380px)/2));background:#221a12;border-bottom:1px solid var(--line)}
+.route-strip a{display:grid;grid-template-columns:auto 1fr;gap:0 10px;padding:15px 11px;text-decoration:none;color:#fff;border-inline-start:1px solid #564431;line-height:1.24}
+.route-strip a:last-child{border-inline-end:1px solid #564431}
+.route-strip a:hover{background:#302216}
+.route-strip a span{grid-row:span 2;color:var(--bronze);font:1.65rem 'Bebas Neue',sans-serif}
+.route-strip small{color:var(--muted);margin-top:4px}
+.intro{background:#14120f}
+.cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));align-items:start}
+.card{padding:12px;background:#1a1713;border-color:#54432f}
+.product-photo{overflow:hidden;background:#eeedeb;border-radius:3px}
+.card .product-photo img{width:100%;height:clamp(215px,22vw,330px);display:block;padding:9px;object-fit:contain;background:none;transition:transform .28s ease}
+.card:hover .product-photo img{transform:scale(1.025)}
+.product-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:13px;color:var(--bronze)}
+.product-badge{border:1px solid #9a794b;border-radius:30px;padding:2px 9px;text-transform:uppercase;letter-spacing:.1em;font-size:.7rem}
+.card details{padding:9px 10px;background:#15120e}
+.card .actions button,.card summary{font-size:.875rem}
+#finder{background:radial-gradient(ellipse at 15% 50%,#342416,transparent 70%),#15120e}
+#quiz{border-top:3px solid var(--bronze);box-shadow:0 12px 35px #0005}
+#quiz .actions button{min-width:min(100%,126px)}
+#essai{background:#231a11}
+@media(max-width:720px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:18px}
+  .hero h1{font-size:clamp(3rem,11vw,5.15rem)}
+  .hero-photos img{aspect-ratio:1.32;padding:10px 12px 45px}
+  .route-strip{padding-inline:0}
+  .route-strip a{grid-template-columns:1fr;font-size:.78rem;padding:10px 8px}
+  .route-strip a span{grid-row:auto}
+  .route-strip small{display:none}
+}
+@media(prefers-reduced-motion:reduce){.card .product-photo img{transition:none}}

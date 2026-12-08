@@ -55,20 +55,25 @@ function renderCards(){
   $('catalogue-count').textContent=matches.length+' modèle(s)';
   $('cards').replaceChildren(...matches.map(r=>{
     const c=node('article');c.className='card';c.id=r.id;
-    c.append(photo(r),node('h3',r.name),node('p',r.benefits));
+    const frame=node('div');frame.className='product-photo';frame.append(photo(r));
+    const meta=node('div');meta.className='product-meta';
+    const badge=node('span',r.style??'Junior');badge.className='product-badge';
+    const price=node('strong',money(r.price));price.title='Prix public indicatif Macron Europe';
+    meta.append(badge,price);
+    c.append(frame,meta,node('h3',r.name),node('p',r.benefits));
     const dl=node('dl');
     for(const [name,get] of specs) dl.append(node('dt',name),node('dd',get(r)??missing));
-    c.append(dl,node('p','Repère terrain HWBT : '+r.coach),link('Fiche officielle Macron',r.source));
+    const detail=node('details');detail.append(node('summary','Fiche technique'),dl,node('p','Repère terrain HWBT : '+r.coach),link('Fiche officielle Macron',r.source));
     const a=node('div');a.className='actions';
     const cmp=button(compare.has(r.id)?'Retirer du comparateur':'Comparer',()=>{
       if(compare.has(r.id))compare.delete(r.id);
       else if(compare.size<3)compare.add(r.id);
       else {$('catalogue-count').textContent='Maximum trois raquettes. Retire un modèle avant d’en ajouter un.';return}
-      renderComparison();renderCards();document.getElementById(r.id)?.querySelector('button')?.focus();
+      renderComparison();cmp.textContent=compare.has(r.id)?'Retirer du comparateur':'Comparer';cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
     });
     cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
     a.append(cmp,button('Sélectionner pour un essai',()=>selectForRequest(r)),button('Sélectionner pour un prix HWBT',()=>selectForRequest(r,'prix')),button('Partager',()=>share(new URL('#'+r.id,location.href).href,'Macron '+r.name)));
-    c.append(a);return c;
+    c.append(a,detail);return c;
   }));
 }
 const filters=[
@@ -160,6 +165,15 @@ function renderMap(){
     grid.append(box);
   }
 }
-$('hero-photos').append(...[rackets[0],rackets[2],rackets[5]].map(r=>photo(r,false)));
+const featured=[rackets[5],rackets[2],rackets[1]];
+featured.forEach((r,i)=>{
+  const b=button(r.name,()=>{
+    $('feature-photo').src=r.photo;$('feature-photo').alt='Macron '+r.name;
+    $('feature-name').textContent=r.name;
+    for(const choice of $('hero-photos').children)choice.setAttribute('aria-pressed',String(choice===b));
+  });
+  b.setAttribute('aria-pressed',String(i===0));
+  $('hero-photos').append(b);
+});
 $('collection').append(link('Présentation et photos officielles Macron 2026',collection));
 renderCards();renderComparison();renderQuestion();renderMap();renderSelection();
