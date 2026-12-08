@@ -1,6 +1,6 @@
 import {rackets,levels,questions,recommend,collection} from './catalogue.mjs';
 import {makeCard} from './social.mjs';
-import {requestEndpoint} from './request-config.mjs';
+import {whatsAppRequest} from './request-config.mjs';
 const $=id=>document.getElementById(id);
 function node(tag,text){const n=document.createElement(tag);if(text!=null)n.textContent=text;return n}
 function button(text,fn){const b=node('button',text);b.type='button';b.onclick=fn;return b}
@@ -37,50 +37,11 @@ function renderSelection(){
 }
 function renderRequestForm(){
   const root=$('request-form');root.replaceChildren();
-  if(!requestEndpoint){
-    root.append(node('p','Les formulaires d’essai et de prix préférentiel ne sont pas encore connectés. Aucun renseignement personnel n’est collecté ici.'));
-    return;
-  }
-  const form=node('form');form.className='request-fields';
-  const fields=[
-    ['name','Prénom et nom','text',true,100,'name'],
-    ['email','Adresse e-mail','email',true,254,'email'],
-    ['phone','Téléphone','tel',true,40,'tel'],
-    ['level','Niveau de jeu','select',true,0],
-    ['club','Club habituel','text',false,120],
-    ['availability','Disponibilités','text',requestType==='essai',220],
-    ['comment','Commentaire','textarea',false,1000]
-  ];
-  for(const [name,title,type,required,max,autocomplete] of fields){
-    const label=node('label',title+(required?'':' (facultatif)'));
-    const input=node(type==='textarea'||type==='select'?type:'input');
-    input.name=name;input.required=required;
-    if(input.tagName==='INPUT')input.type=type;
-    if(max)input.maxLength=max;
-    if(autocomplete)input.autocomplete=autocomplete;
-    if(type==='select'){
-      const empty=node('option','Choisir');empty.value='';input.append(empty);
-      for(const value of [...levels,'Junior'])input.append(node('option',value));
-    }
-    label.append(input);form.append(label);
-  }
-  const notice=node('p','Tes informations servent à répondre à cette demande. ');
-  notice.append(link('Confidentialité','../confidentialite.html'));
-  const submit=node('button','Envoyer ma demande');submit.type='submit';submit.disabled=!selections[requestType].size;
-  const status=node('p');status.setAttribute('role','status');
-  form.append(notice,submit,status);root.append(form);
-  const type=requestType;
-  form.onsubmit=async ev=>{
-    ev.preventDefault();submit.disabled=true;
-    const models=[...selections[type]];
-    try{
-      const resp=await fetch(requestEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...Object.fromEntries(new FormData(form)),type,models}),signal:AbortSignal.timeout(12000)});
-      const data=await resp.json();
-      if(!resp.ok||typeof data.receipt!=='string'||!data.receipt)throw Error('Missing receipt');
-      form.reset();status.textContent='Demande reçue. HWBT te recontactera. Aucun créneau ni commande n’est confirmé.';
-    }catch{status.textContent='La réception de ta demande n’a pas pu être confirmée.'}
-    finally{submit.disabled=false}
-  };
+  const names=rackets.filter(r=>selections[requestType].has(r.id)).map(r=>r.name);
+  const btn=link(requestType==='essai'?'Demander un essai sur WhatsApp':'Demander mon prix HWBT sur WhatsApp',whatsAppRequest(requestType,names));
+  btn.target='_blank';btn.rel='noopener noreferrer';btn.className='primary';
+  const actions=node('div');actions.className='actions';actions.append(btn);
+  root.append(actions,node('p','WhatsApp ouvre un message prérempli que tu peux compléter avant de l’envoyer.'));
 }
 async function share(url,title){
   try{
