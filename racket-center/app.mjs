@@ -51,20 +51,57 @@ async function share(url,title){
     $('catalogue-count').textContent='Lien copié.';
   }catch(e){if(e.name!=='AbortError')window.prompt('Copie ce lien :',url)}
 }
+function fact(label,value){
+  const item=node('div');item.append(node('dt',label),node('dd',value));return item;
+}
+const productLink=r=>new URL('#'+r.id,location.href).href;
+function openProduct(r){
+  const sheet=$('product-sheet');
+  const close=button('Fermer ×',()=>sheet.close());close.className='sheet-close';
+  const hero=node('div');hero.className='sheet-hero';
+  const visual=node('div');visual.className='product-photo';visual.append(photo(r,false));
+  const intro=node('div');
+  const brand=node('p','Macron Padel · Collection 2026');brand.className='eyebrow';
+  const title=node('h2',r.name);title.id='product-sheet-title';
+  const price=node('p');price.className='product-price';
+  price.append(node('strong',money(r.price)),node('small','Prix public indicatif Macron Europe'));
+  intro.append(brand,title,node('p',level(r)+(r.style?' · '+r.style:'')),price,node('p','Disponibilité HWBT : '+r.availability.toLowerCase()));
+  const actions=node('div');actions.className='actions';
+  const trial=button('Demander un essai',()=>{sheet.close();selectForRequest(r)});trial.className='primary';
+  actions.append(trial,button('Demander mon prix HWBT',()=>{sheet.close();selectForRequest(r,'prix')}));
+  intro.append(actions);hero.append(visual,intro);
+  const body=node('div');body.className='sheet-body';
+  const strengths=node('ul');strengths.className='product-strengths';
+  strengths.append(...r.benefits.split(' · ').map(value=>node('li',value)));
+  const coach=node('div');coach.className='product-coach';
+  coach.append(node('h3','Le conseil du coach'),node('p',r.coach),node('p',r.tradeoff));
+  const tech=node('dl');tech.className='product-facts';
+  const listed=specs.filter(([label])=>['Forme','Poids','Équilibre','Matériau','Noyau','Technologies'].includes(label));
+  tech.append(...listed.filter(([,get])=>get(r)!=null).map(([label,get])=>fact(label,get(r))));
+  const foot=node('div');foot.className='actions';
+  foot.append(link('Voir chez Macron ↗',r.source),button('Partager la fiche',()=>share(productLink(r),'Macron '+r.name)));
+  body.append(node('h3','Les atouts du modèle'),strengths,coach,node('h3','Caractéristiques vérifiées'));
+  if(tech.children.length)body.append(tech);
+  if(tech.children.length<listed.length)body.append(node('p','Certaines caractéristiques restent à confirmer.'));
+  body.append(foot);
+  sheet.replaceChildren(close,hero,body);if(!sheet.open)sheet.showModal();sheet.scrollTop=0;close.focus();
+}
 function renderCards(){
   const matches=rackets.filter(r=>filters.every(({select,match})=>!select.value||match(r,select.value)));
   $('catalogue-count').textContent=matches.length+' modèle(s)';
   $('cards').replaceChildren(...matches.map(r=>{
     const c=node('article');c.className='card';c.id=r.id;
     const frame=node('div');frame.className='product-photo';frame.append(photo(r));
+    const body=node('div');body.className='product-body';
     const meta=node('div');meta.className='product-meta';
     const badge=node('span',r.style??'Junior');badge.className='product-badge';
-    const price=node('strong',money(r.price));price.title='Prix public indicatif Macron Europe';
+    const price=node('span');price.className='product-price';price.append(node('strong',money(r.price)),node('small','Prix public indicatif'));
     meta.append(badge,price);
-    c.append(frame,meta,node('h3',r.name),node('p',r.benefits));
-    const dl=node('dl');
-    for(const [name,get] of specs) dl.append(node('dt',name),node('dd',get(r)??missing));
-    const detail=node('details');detail.append(node('summary','Fiche technique'),dl,node('p','Repère terrain HWBT : '+r.coach),link('Fiche officielle Macron',r.source));
+    const audience=node('p',level(r));audience.className='product-level';
+    const highlights=node('p',r.benefits);highlights.className='product-highlights';
+    const facts=node('dl');facts.className='product-facts';
+    for(const [label,value] of [['Matériau',r.material],['Forme',r.shape],['Noyau',r.eva!=null?'EVA '+r.eva:null]])if(value)facts.append(fact(label,value));
+    body.append(meta,node('h3',r.name),audience,highlights);if(facts.children.length)body.append(facts);
     const a=node('div');a.className='actions';
     const cmp=button(compare.has(r.id)?'Retirer du comparateur':'Comparer',()=>{
       if(compare.has(r.id))compare.delete(r.id);
@@ -73,8 +110,9 @@ function renderCards(){
       renderComparison();cmp.textContent=compare.has(r.id)?'Retirer du comparateur':'Comparer';cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
     });
     cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
-    a.append(cmp,button('Sélectionner pour un essai',()=>selectForRequest(r)),button('Sélectionner pour un prix HWBT',()=>selectForRequest(r,'prix')),button('Partager',()=>share(new URL('#'+r.id,location.href).href,'Macron '+r.name)));
-    c.append(a,detail);return c;
+    const detail=button('Voir la fiche ↗',()=>openProduct(r));detail.className='primary';
+    a.append(detail,cmp);
+    body.append(a);c.append(frame,body);return c;
   }));
 }
 const filters=[
@@ -183,7 +221,7 @@ function renderMap(){
     syncGuideCompare=sync;
     sync();
     const trial=button('Demander un essai',()=>selectForRequest(r));trial.className='primary';
-    const detail=link('Fiche complète','#'+r.id);detail.onclick=clearGuideFilters;
+    const detail=button('Fiche complète',()=>openProduct(r));
     controls.append(trial,cmp,detail,link('Voir le comparateur','#comparer'));
     panel.replaceChildren(info,controls,status);
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches)info.animate([{opacity:.55},{opacity:1}],200);

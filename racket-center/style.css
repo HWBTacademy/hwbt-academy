@@ -110,3 +110,37 @@ header a{text-decoration:none;color:#eee8dd;font-weight:600}
   .route-strip small{display:none}
 }
 @media(prefers-reduced-motion:reduce){.card .product-photo img{transition:none}}
+
+/* Produit : carte compacte, fiche détaillée à la demande. */
+.cards{align-items:stretch}
+.card{display:flex;flex-direction:column;padding:0;overflow:hidden;border-radius:10px;background:#1a1612}
+.card .product-photo{border-radius:0;background:#f0f0f0;border-bottom:1px solid #6c5739}
+.product-body{padding:16px;flex:1;display:flex;flex-direction:column;align-items:stretch}
+.product-body h3{margin:.26em 0 0;font-size:clamp(2rem,4vw,2.7rem)}
+.product-meta{margin:0;align-items:flex-start}
+.product-price{display:grid;line-height:1.2;color:var(--bronze)}
+.product-meta .product-price{text-align:right}
+.product-price strong{font-size:1.3rem}
+.product-price small{margin-top:4px;color:var(--muted);font-size:.72rem}
+.product-level{margin:.25rem 0 0;font-size:.85rem;color:#f0cf9a}
+.product-highlights{margin:.55rem 0;font-size:.9rem}
+.product-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,78px),1fr));gap:7px;margin:10px 0}
+.product-facts>div{padding:7px;background:#100e0c;border:1px solid #544330;border-radius:4px}
+.product-facts dt{font-size:.73rem}
+.product-facts dd{font-size:.88rem;color:#fff;overflow-wrap:anywhere}
+.product-body .actions{margin:auto 0 0;padding-top:10px}
+.product-body .actions button{flex:1}
+#product-sheet{width:min(920px,calc(100% - 24px));max-height:calc(100dvh - 26px);padding:0;border:1px solid #98794f;border-radius:12px;background:#1a1612;color:#fff;overscroll-behavior:contain}
+#product-sheet::backdrop{background:#000c}
+.sheet-close{position:sticky;top:8px;z-index:2;display:block;margin:8px 8px 0 auto;background:#16120f}
+.sheet-hero,.sheet-body{padding:clamp(14px,4vw,32px)}
+.sheet-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(12px,4vw,32px)}
+.sheet-hero img{display:block;width:100%;height:clamp(190px,32vw,350px);object-fit:contain;background:#f0f0f0}
+.sheet-hero h2{overflow-wrap:anywhere}
+.sheet-body{border-top:1px solid #544330}
+.product-strengths{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none}
+.product-strengths li{padding:5px 10px;border:1px solid #7d613d;border-radius:20px;color:#fae0b0}
+.product-coach{margin:18px 0;padding:13px;border-left:3px solid var(--bronze);background:#272014}
+.product-coach p{margin:5px 0}
+.sheet-body .product-facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+@media(max-width:600px){.sheet-hero{grid-template-columns:minmax(0,1fr)}.sheet-hero img{height:min(240px,45dvh)}}
