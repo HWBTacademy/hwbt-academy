@@ -55,6 +55,11 @@ function fact(label,value){
   const item=node('div');item.append(node('dt',label),node('dd',value));return item;
 }
 const productLink=r=>new URL('#'+r.id,location.href).href;
+function rheonBadge(r){
+  if(!r.tech?.includes('RHEON'))return null;
+  const badge=link('RHEON™ · Anti-vibrations','#rheon');
+  badge.className='rheon-badge';return badge;
+}
 function openProduct(r){
   const sheet=$('product-sheet');
   const close=button('Fermer ×',()=>sheet.close());close.className='sheet-close';
@@ -66,6 +71,8 @@ function openProduct(r){
   const price=node('p');price.className='product-price';
   price.append(node('strong',money(r.price)),node('small','Prix public indicatif Macron Europe'));
   intro.append(brand,title,node('p',level(r)+(r.style?' · '+r.style:'')),price,node('p','Disponibilité HWBT : '+r.availability.toLowerCase()));
+  const techBadge=rheonBadge(r);
+  if(techBadge){techBadge.onclick=()=>sheet.close();intro.append(techBadge)}
   const actions=node('div');actions.className='actions';
   const trial=button('Demander un essai',()=>{sheet.close();selectForRequest(r)});trial.className='primary';
   actions.append(trial,button('Demander mon prix HWBT',()=>{sheet.close();selectForRequest(r,'prix')}));
@@ -81,6 +88,13 @@ function openProduct(r){
   const foot=node('div');foot.className='actions';
   foot.append(link('Voir chez Macron ↗',r.source),button('Partager la fiche',()=>share(productLink(r),'Macron '+r.name)));
   body.append(node('h3','Les atouts du modèle'),strengths,coach,node('h3','Caractéristiques vérifiées'));
+  if(r.id.startsWith('elite-')){
+    const impact=node('div');impact.className='product-coach';
+    impact.append(node('h3','Ce que change RHEON™'),node('p',r.id==='elite-control-ii'
+      ? 'Sur une volée bloquée ou une sortie de vitre, compare les vibrations ressenties dans le manche quand tu prends la balle un peu hors du centre.'
+      : 'La réponse reste ferme pour accélérer. RHEON vise à atténuer les vibrations transmises à la main : compare la sensation après une volée appuyée ou un smash.'));
+    body.insertBefore(impact,coach);
+  }
   if(tech.children.length)body.append(tech);
   if(tech.children.length<listed.length)body.append(node('p','Certaines caractéristiques restent à confirmer.'));
   body.append(foot);
@@ -101,7 +115,7 @@ function renderCards(){
     const highlights=node('p',r.benefits);highlights.className='product-highlights';
     const facts=node('dl');facts.className='product-facts';
     for(const [label,value] of [['Matériau',r.material],['Forme',r.shape],['Noyau',r.eva!=null?'EVA '+r.eva:null]])if(value)facts.append(fact(label,value));
-    body.append(meta,node('h3',r.name),audience,highlights);if(facts.children.length)body.append(facts);
+    body.append(meta,node('h3',r.name),audience,highlights);const techBadge=rheonBadge(r);if(techBadge)body.append(techBadge);if(facts.children.length)body.append(facts);
     const a=node('div');a.className='actions';
     const cmp=button(compare.has(r.id)?'Retirer du comparateur':'Comparer',()=>{
       if(compare.has(r.id))compare.delete(r.id);
@@ -195,7 +209,7 @@ function renderMap(){
   const grid=$('map-grid'), panel=$('map-detail'), pins=[];
   // Positions qualitatives relevées visuellement sur la référence fournie.
   const positions=[
-    ['elite-power-ii',63,11],['aspire-power-ii',63,34],['ignite-i',24,42],
+    ['elite-power-ii',63,11],['aspire-power-ii',63,34],['ignite-i',22,40],
     ['elite-control-ii',47,57],['origin-i',16,78],['aspire-control-ii',47,87]
   ];
   function show(r,pin){
@@ -230,9 +244,9 @@ function renderMap(){
   $('guide-junior').onclick=clearGuideFilters;
   for(const [id,x,y] of positions){
     const r=rackets.find(item=>item.id===id);
-    const pin=button(r.name,()=>show(r,pin));
+    const pin=button('',()=>show(r,pin));
     const photoEl=photo(r);photoEl.alt='';
-    pin.prepend(photoEl);pin.className='guide-pin';
+    pin.append(photoEl,node('span',r.name));pin.className='guide-pin';
     pin.style.setProperty('--x',x+'%');pin.style.setProperty('--y',y+'%');
     pin.setAttribute('aria-pressed','false');
     pins.push(pin);grid.append(pin);

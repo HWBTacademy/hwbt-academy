@@ -144,3 +144,25 @@ header a{text-decoration:none;color:#eee8dd;font-weight:600}
 .product-coach p{margin:5px 0}
 .sheet-body .product-facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
 @media(max-width:600px){.sheet-hero{grid-template-columns:minmax(0,1fr)}.sheet-hero img{height:min(240px,45dvh)}}
+
+.rheon-feature{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(18px,5vw,60px);background:radial-gradient(ellipse at 18% 18%,#433220,transparent 65%),#15120e}
+.rheon-lines{display:grid;gap:10px;align-content:center}
+.rheon-lines>div,.rheon-metrics>div{background:#1b1610;border:1px solid #735b3c;padding:12px;border-radius:6px}
+.rheon-lines p{margin:5px 0}
+.rheon-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rheon-metrics strong{display:block;color:var(--bronze);font:clamp(2rem,4vw,4rem)/1 'Bebas Neue',sans-serif}
+.rheon-metrics span,.rheon-source{font-size:.82rem}
+.rheon-badge{align-self:flex-start;display:inline-block;width:fit-content;padding:3px 8px;border:1px solid #947347;border-radius:4px;color:#f4d296;text-decoration:none;font-size:.75rem;font-weight:700}
+.rheon-badge:hover{text-decoration:underline}
+.card .product-photo img,.sheet-hero img{padding:0}
+.card .product-photo img{height:clamp(244px,25vw,365px)}
+.guide-zone{position:absolute;right:9px;color:#d4ad75aa;font:.8rem 'Bebas Neue',sans-serif;letter-spacing:.15em;pointer-events:none}
+.zone-power{top:8px}.zone-control{bottom:8px}
+.guide-pin{flex-direction:column;text-align:center;padding:0;border:0;background:transparent;box-shadow:none;width:clamp(74px,13vw,132px);gap:3px}
+.guide-pin img{width:clamp(43px,6.6vw,72px);border:1px solid #98774c;border-radius:5px}
+.guide-pin span{background:#231b13;color:#fff4e3;border:1px solid #98774c;padding:3px 5px;border-radius:3px}
+.guide-pin[aria-pressed=true]{background:transparent}
+.guide-pin:is(:hover,[aria-pressed=true]) span{background:var(--bronze);color:#19120b}
+.guide-pin[aria-pressed=true] img{outline:2px solid #edc78d;outline-offset:2px}
+@media(max-width:720px){.rheon-feature{grid-template-columns:1fr}}
+@media(max-width:480px){.guide-pin{width:74px}.guide-plot{height:580px}.guide-pin img{width:45px}}
