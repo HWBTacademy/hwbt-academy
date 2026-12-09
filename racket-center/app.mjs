@@ -55,6 +55,12 @@ function fact(label,value){
   const item=node('div');item.append(node('dt',label),node('dd',value));return item;
 }
 const productLink=r=>new URL('#'+r.id,location.href).href;
+const rheonTrial={
+  'aspire-control-ii':'Sur une volée de placement ou une sortie de vitre, compare les sensations dans le manche après une frappe légèrement décentrée.',
+  'aspire-power-ii':'Sur une volée appuyée ou un smash, compare la réponse ferme de la raquette et les vibrations ressenties dans la main après l’impact.',
+  'elite-control-ii':'Sur une volée bloquée ou une sortie de vitre, compare les vibrations ressenties dans le manche quand tu prends la balle un peu hors du centre.',
+  'elite-power-ii':'La réponse reste ferme pour accélérer. RHEON vise à atténuer les vibrations transmises à la main : compare la sensation après une volée appuyée ou un smash.'
+};
 function rheonBadge(r){
   if(!r.tech?.includes('RHEON'))return null;
   const badge=link('RHEON™ · Anti-vibrations','#rheon');
@@ -88,11 +94,9 @@ function openProduct(r){
   const foot=node('div');foot.className='actions';
   foot.append(link('Voir chez Macron ↗',r.source),button('Partager la fiche',()=>share(productLink(r),'Macron '+r.name)));
   body.append(node('h3','Les atouts du modèle'),strengths,coach,node('h3','Caractéristiques vérifiées'));
-  if(r.id.startsWith('elite-')){
+  if(techBadge&&rheonTrial[r.id]){
     const impact=node('div');impact.className='product-coach';
-    impact.append(node('h3','Ce que change RHEON™'),node('p',r.id==='elite-control-ii'
-      ? 'Sur une volée bloquée ou une sortie de vitre, compare les vibrations ressenties dans le manche quand tu prends la balle un peu hors du centre.'
-      : 'La réponse reste ferme pour accélérer. RHEON vise à atténuer les vibrations transmises à la main : compare la sensation après une volée appuyée ou un smash.'));
+    impact.append(node('h3','Ce que change RHEON™'),node('p',rheonTrial[r.id]));
     body.insertBefore(impact,coach);
   }
   if(tech.children.length)body.append(tech);
