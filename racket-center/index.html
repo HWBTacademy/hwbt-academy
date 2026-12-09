@@ -10,11 +10,11 @@
 <meta property="og:image" content="https://about.macron.com/wp-content/uploads/2026/04/NEWS_MACRON_PADEL_2026_1920x1080.jpg">
 <meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=studio1">
-<script type="module" src="app.mjs?v=studio1"></script>
+<link rel="stylesheet" href="style.css?v=guide1">
+<script type="module" src="app.mjs?v=guide1"></script>
 </head>
 <body>
-<header><a href="../" aria-label="Retour à HWBT Academy"><img width="112" height="52" src="../assets/img/logo-hwbt-transparent.webp" alt="HWBT Academy"></a><a href="#collection">Collection</a><a href="#finder">Finder</a><a href="#essai">Essai</a></header>
+<header><a href="../" aria-label="Retour à HWBT Academy"><img width="112" height="52" src="../assets/img/logo-hwbt-transparent.webp" alt="HWBT Academy"></a><a href="#map">Guide</a><a href="#collection">Collection</a><a href="#finder">Finder</a><a href="#essai">Essai</a></header>
 <div class="preview-notice">Aperçu du Racket Center · Demandes d’essai et de prix par WhatsApp.</div>
 <main>
 <section class="hero">
@@ -34,9 +34,21 @@
 </section>
 <nav class="route-strip" aria-label="Explorer le Racket Center">
   <a href="#finder"><span>01</span><strong>Trouve ton profil</strong><small>8 questions sur ton jeu</small></a>
-  <a href="#collection"><span>02</span><strong>Compare les modèles</strong><small>7 raquettes Macron</small></a>
+  <a href="#map"><span>02</span><strong>Explore le guide</strong><small>Du contrôle à la puissance</small></a>
   <a href="#essai"><span>03</span><strong>Passe sur le terrain</strong><small>Demande un essai à Argayon</small></a>
 </nav>
+<section id="map"><p class="eyebrow">Macron Padel · Collection 2026</p><h2>Rackets <em>Guide</em></h2>
+<p>Tu préfères un toucher souple ou ferme ? Tu joues plutôt contrôle ou puissance ? Sélectionne une raquette pour voir ce qui la distingue.</p>
+<div class="guide-layout">
+  <div class="guide-chart">
+    <div class="guide-y"><span>Puissance ↑</span><span>Contrôle ↓</span></div>
+    <div id="map-grid" class="guide-plot" role="group" aria-label="Carte qualitative des raquettes adultes"></div>
+    <div class="guide-x"><span>← Souple</span><strong>Toucher à l’impact</strong><span>Ferme →</span></div>
+  </div>
+  <div id="map-detail" class="guide-detail"></div>
+</div>
+<p class="guide-note">Positions qualitatives indicatives, inspirées du guide de référence fourni : ni mesures de rigidité ni notes de performance. <a href="#next-gen-ii" id="guide-junior">Next Gen II Junior : voir la fiche à part.</a></p>
+</section>
 <section class="intro"><p class="eyebrow">L’accompagnement HWBT</p><h2>Du conseil au terrain</h2><p>HWBT Academy t’aide à lire les différences entre les modèles, puis à vérifier tes sensations en jeu. Le but : choisir une raquette adaptée à ton padel, pas à une fiche marketing.</p></section>
 <section id="collection"><p class="eyebrow">Collection 2026</p><h2>Sept raquettes, des jeux différents</h2>
   <p>Prix publics indicatifs relevés sur <a href="https://www.macron.com/eu/racket-sports-activewear/padel/rackets.html">Macron Europe</a>, hors offre HWBT. Stock et démo à confirmer.</p>
@@ -44,9 +56,6 @@
 </section>
 <section id="comparer"><p class="eyebrow">Face à face</p><h2>Comparateur</h2><div id="comparison"></div><aside><strong>Le conseil du coach</strong><p>Sur le terrain, alterne volée bloquée, sortie de vitre et smash avec les mêmes balles avant de trancher.</p></aside></section>
 <section id="finder"><p class="eyebrow">Racket Finder · 8 étapes</p><h2>Trouve ton point de départ</h2><div id="quiz"></div><div id="results"></div></section>
-<section id="map"><p class="eyebrow">Repères HWBT</p><h2>Racket Performance Map</h2>
-<p>Placement qualitatif HWBT d’après les orientations de jeu et les noyaux documentés par Macron. Ce graphique n’est pas une mesure de rigidité ni une notation officielle. Les modèles sans données suffisantes ne sont pas positionnés.</p>
-<div id="map-grid" class="map-grid"></div><div id="map-detail" aria-live="polite"></div></section>
 <section id="technologies"><p class="eyebrow">Technology Center</p><h2>Ce que tu peux sentir</h2>
 <details><summary>Carbone 3K, 12K et fibre de verre</summary><p>3K et 12K décrivent le nombre de filaments par mèche ; ils ne suffisent pas à comparer la rigidité. Sur une volée bloquée, compare le retour de balle et la régularité des frappes décentrées. La fibre de verre de l’Origin est associée par Macron à un jeu plus tolérant.</p></details>
 <details><summary>Mousses EVA</summary><p>Le noyau contribue au toucher. Compare les sorties de vitre jouées sans élan et les bandejas en accélération. Le cadre et la face modifient eux aussi la réponse : le chiffre EVA ne raconte pas toute la raquette.</p></details>

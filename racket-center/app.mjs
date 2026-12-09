@@ -14,6 +14,7 @@ const specs=[
 ];
 const missing='Non vérifié';
 const compare=new Set(), selections={essai:new Set(),prix:new Set()};
+let syncGuideCompare=()=>{};
 let requestType='essai';
 const action=(text,fn)=>{const a=node('div');a.className='actions';a.append(button(text,fn));return a};
 function selectForRequest(r,type='essai'){
@@ -90,6 +91,7 @@ const filters=[
   select.onchange=renderCards;l.append(select);$('filters').append(l);return {select,match};
 });
 function renderComparison(){
+  syncGuideCompare();
   const root=$('comparison');root.replaceChildren();
   const list=rackets.filter(r=>compare.has(r.id));
   if(!list.length){root.append(node('p','Sélectionne jusqu’à trois modèles depuis la collection.'));return}
@@ -152,18 +154,52 @@ function renderResults(){
   root.append(node('p','Les caractéristiques donnent une direction. Les sensations font la différence.'),action('Recommencer',()=>{step=0;answers.length=0;Object.keys(current).forEach(key=>delete current[key]);renderQuestion(true)}));title.focus();
 }
 function renderMap(){
-  const grid=$('map-grid');const cols=['contrôle','polyvalence','puissance'];
-  const bands=[['Plus ferme',r=>r.eva>=28],['Plus souple',r=>r.eva<28]];
-  for(const [band,predicate] of bands) for(const style of cols){
-    const box=node('div');box.append(node('strong',style+' · '+band));
-    for(const r of rackets.filter(r=>r.style===style&&r.eva!=null&&predicate(r))){
-      const b=button(r.name,()=>{
-        $('map-detail').replaceChildren(node('h3',r.name),node('p',r.benefits+' — '+r.material+' · EVA '+r.eva),link('Voir le modèle','#'+r.id));
-        if(!matchMedia('(prefers-reduced-motion: reduce)').matches)$('map-detail').animate([{opacity:.55},{opacity:1}],220);
-      });b.prepend(photo(r));box.append(b);
+  const grid=$('map-grid'), panel=$('map-detail'), pins=[];
+  // Positions qualitatives relevées visuellement sur la référence fournie.
+  const positions=[
+    ['elite-power-ii',63,11],['aspire-power-ii',63,34],['ignite-i',24,42],
+    ['elite-control-ii',47,57],['origin-i',16,78],['aspire-control-ii',47,87]
+  ];
+  function show(r,pin){
+    for(const other of pins)other.setAttribute('aria-pressed',String(other===pin));
+    const info=node('div');info.setAttribute('aria-live','polite');
+    const eyebrow=node('p','Sur le terrain');eyebrow.className='eyebrow';
+    const price=node('p',money(r.price)+' · Prix public Macron Europe');
+    price.className='guide-price';
+    info.append(eyebrow,node('h3',r.name),node('p',r.benefits),node('p',r.material+' / EVA '+r.eva),node('p',r.coach),price);
+    const controls=node('div');controls.className='actions';
+    const cmp=button('',()=>{
+      if(compare.has(r.id))compare.delete(r.id);
+      else if(compare.size<3)compare.add(r.id);
+      else {status.textContent='Comparateur plein : retire un modèle depuis la collection.';return}
+      renderComparison();renderCards();sync();
+      status.textContent=compare.has(r.id)?r.name+' ajoutée au comparateur.':r.name+' retirée du comparateur.';
+    });
+    const status=node('p');status.setAttribute('role','status');
+    function sync(){
+      cmp.textContent=compare.has(r.id)?'Retirer du comparateur':'Comparer';
+      cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
     }
-    grid.append(box);
+    syncGuideCompare=sync;
+    sync();
+    const trial=button('Demander un essai',()=>selectForRequest(r));trial.className='primary';
+    const detail=link('Fiche complète','#'+r.id);detail.onclick=clearGuideFilters;
+    controls.append(trial,cmp,detail,link('Voir le comparateur','#comparer'));
+    panel.replaceChildren(info,controls,status);
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches)info.animate([{opacity:.55},{opacity:1}],200);
   }
+  function clearGuideFilters(){if(filters.some(({select})=>select.value)){for(const {select} of filters)select.value='';renderCards()}}
+  $('guide-junior').onclick=clearGuideFilters;
+  for(const [id,x,y] of positions){
+    const r=rackets.find(item=>item.id===id);
+    const pin=button(r.name,()=>show(r,pin));
+    const photoEl=photo(r);photoEl.alt='';
+    pin.prepend(photoEl);pin.className='guide-pin';
+    pin.style.setProperty('--x',x+'%');pin.style.setProperty('--y',y+'%');
+    pin.setAttribute('aria-pressed','false');
+    pins.push(pin);grid.append(pin);
+  }
+  show(rackets.find(r=>r.id===positions[0][0]),pins[0]);
 }
 const featured=[rackets[5],rackets[2],rackets[1]];
 featured.forEach((r,i)=>{
