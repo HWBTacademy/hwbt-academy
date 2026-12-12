@@ -511,10 +511,13 @@ section[id]{scroll-margin-top:86px}
 .shop-look{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid #83683f;background:#211a12}
 .shop-look h3{margin:0;font:400 clamp(24px,4vw,36px)/1 'Bebas Neue',sans-serif;color:#f8ecd9}
 .shop-look p{margin:0 0 5px;color:#e3d6c1;font-size:14px}
-.shop-look strong{color:#e6b96f;font-size:18px}
+.shop-look .shop-look-number{color:#e6b96f;font-size:12px;letter-spacing:.13em;margin:4px 0 0}
 .shop-look .shop-order{font-size:11px;min-height:44px;text-align:center}
-.shop-look-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
-.shop-look-images img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#151411}
+.shop-look-image{display:block}
+.shop-look-image img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#151411}
+.shop-look-image:focus-visible{outline:2px solid #e6b96f;outline-offset:3px}
+.shop-look h3{margin-bottom:8px}
+#shop-macron{scroll-margin-top:125px}
 .shop-look-info{color:#e3d6c1;font-size:14px}
 @media(max-width:768px){
   body{background:#050505;color:#fff}
@@ -1024,29 +1027,36 @@ section[id]{scroll-margin-top:86px}
   <section class="section" id="shop">
     <div class="s-label reveal fr-only">Shop</div>
     <div class="s-label reveal en-only">Shop</div>
-    <h2 class="s-title reveal">HWBT Sportswear</h2>
-    <p class="shop-look-info fr-only">Trois idées de tenues HWBT à composer avec les pièces du Shop. Les prix affichés sont les totaux des deux pièces ; tailles et disponibilités à confirmer sur WhatsApp.</p>
-    <p class="shop-look-info en-only">Three HWBT outfit ideas made from items in the shop. Prices are the totals for both items; confirm sizes and availability via WhatsApp.</p>
+    <h2 class="s-title" id="shop-macron"><span class="fr-only">Sélection Macron</span><span class="en-only">Macron selection</span></h2>
+    <p class="shop-look-info fr-only">Quatre looks Macron sélectionnés par HWBT Academy. Prix, tailles et disponibilité sur demande.</p>
+    <p class="shop-look-info en-only">Four Macron looks selected by HWBT Academy. Pricing, sizes and availability on request.</p>
     <div class="shop-looks">
-      <article class="shop-look">
-        <div class="shop-look-images"><img src="assets/img/sportswear-tshirt-competition.webp" alt="" loading="lazy"><img src="assets/img/sportswear-short-technique.webp" alt="" loading="lazy"></div>
-        <h3><span class="fr-only">Tenue compétition</span><span class="en-only">Match outfit</span></h3>
-        <p><span class="fr-only">T-shirt compétition + short technique</span><span class="en-only">Competition T-shirt + technical shorts</span></p><strong>36 €</strong>
-        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20comp%C3%A9tition%20HWBT%20%3A%20T-shirt%20comp%C3%A9tition%20et%20short%20technique.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      <article class="shop-look" id="macron-look-01">
+        <a class="shop-look-image" href="assets/img/macron-look-01.webp" target="_blank" rel="noopener" aria-label="Look 01 · Nathan × Miguel IV — visuel en grand"><img src="assets/img/macron-look-01.webp" width="1000" height="1250" alt="Look 01 · Nathan × Miguel IV" loading="lazy" decoding="async"></a>
+        <p class="shop-look-number">LOOK 01</p>
+        <h3>Nathan × Miguel IV</h3>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20look%2001%20de%20la%20s%C3%A9lection%20Macron%20%3A%20Nathan%20%C3%97%20Miguel%20IV.%20Quels%20sont%20le%20prix%20et%20les%20tailles%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
       </article>
-      <article class="shop-look">
-        <div class="shop-look-images"><img src="assets/img/sportswear-tshirt-entrainement.webp" alt="" loading="lazy"><img src="assets/img/sportswear-short-technique.webp" alt="" loading="lazy"></div>
-        <h3><span class="fr-only">Tenue entraînement</span><span class="en-only">Training outfit</span></h3>
-        <p><span class="fr-only">T-shirt entraînement + short technique</span><span class="en-only">Training T-shirt + technical shorts</span></p><strong>30 €</strong>
-        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20entra%C3%AEnement%20HWBT%20%3A%20T-shirt%20entra%C3%AEnement%20et%20short%20technique.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      <article class="shop-look" id="macron-look-02">
+        <a class="shop-look-image" href="assets/img/macron-look-02.webp" target="_blank" rel="noopener" aria-label="Look 02 · Banjo × Accordéon — visuel en grand"><img src="assets/img/macron-look-02.webp" width="1000" height="1250" alt="Look 02 · Banjo × Accordéon" loading="lazy" decoding="async"></a>
+        <p class="shop-look-number">LOOK 02</p>
+        <h3>Banjo × Accordéon</h3>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20look%2002%20de%20la%20s%C3%A9lection%20Macron%20%3A%20Banjo%20%C3%97%20Accord%C3%A9on.%20Quels%20sont%20le%20prix%20et%20les%20tailles%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
       </article>
-      <article class="shop-look">
-        <div class="shop-look-images"><img src="assets/img/sportswear-hoodie.webp" alt="" loading="lazy"><img src="assets/img/sportswear-pantalon-coton.webp" alt="" loading="lazy"></div>
-        <h3><span class="fr-only">Tenue après-match</span><span class="en-only">Post-match outfit</span></h3>
-        <p><span class="fr-only">Hoodie Academy + pantalon coton</span><span class="en-only">Academy hoodie + cotton joggers</span></p><strong>45 €</strong>
-        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20apr%C3%A8s-match%20HWBT%20%3A%20hoodie%20Academy%20et%20pantalon%20coton.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      <article class="shop-look" id="macron-look-03">
+        <a class="shop-look-image" href="assets/img/macron-look-03.webp" target="_blank" rel="noopener" aria-label="Look 03 · Juan III × Miguel IV — visuel en grand"><img src="assets/img/macron-look-03.webp" width="1000" height="1250" alt="Look 03 · Juan III × Miguel IV" loading="lazy" decoding="async"></a>
+        <p class="shop-look-number">LOOK 03</p>
+        <h3>Juan III × Miguel IV</h3>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20look%2003%20de%20la%20s%C3%A9lection%20Macron%20%3A%20Juan%20III%20%C3%97%20Miguel%20IV.%20Quels%20sont%20le%20prix%20et%20les%20tailles%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      </article>
+      <article class="shop-look" id="macron-look-04">
+        <a class="shop-look-image" href="assets/img/macron-look-04.webp" target="_blank" rel="noopener" aria-label="Look 04 · Magister × Miguel IV — visuel en grand"><img src="assets/img/macron-look-04.webp" width="1000" height="1250" alt="Look 04 · Magister × Miguel IV" loading="lazy" decoding="async"></a>
+        <p class="shop-look-number">LOOK 04</p>
+        <h3>Magister × Miguel IV</h3>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20look%2004%20de%20la%20s%C3%A9lection%20Macron%20%3A%20Magister%20%C3%97%20Miguel%20IV.%20Quels%20sont%20le%20prix%20et%20les%20tailles%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
       </article>
     </div>
+    <h2 class="s-title">HWBT Sportswear</h2>
     <div class="shop-grid reveal">
 
       <div class="shop-item">
@@ -1299,10 +1309,9 @@ function closeMenu(){
 
 // Lang switcher
 const NL_TEXT={
-  "Trois idées de tenues HWBT à composer avec les pièces du Shop. Les prix affichés sont les totaux des deux pièces ; tailles et disponibilités à confirmer sur WhatsApp.":"Drie HWBT-outfits met artikelen uit de shop. De prijs is het totaal voor beide stuks. Vraag maten en beschikbaarheid na via WhatsApp.",
-  "Tenue compétition":"Wedstrijdoutfit","Tenue entraînement":"Trainingsoutfit","Tenue après-match":"Outfit na de wedstrijd",
-  "T-shirt compétition + short technique":"Wedstrijdshirt + technische short","T-shirt entraînement + short technique":"Trainingsshirt + technische short",
-  "Hoodie Academy + pantalon coton":"Academy-hoodie + katoenen joggingbroek","Demander cette tenue":"Vraag naar deze outfit",
+  "Sélection Macron":"Macron-selectie",
+  "Quatre looks Macron sélectionnés par HWBT Academy. Prix, tailles et disponibilité sur demande.":"Vier Macron-outfits geselecteerd door HWBT Academy. Prijzen, maten en beschikbaarheid op aanvraag.",
+  "Demander cette tenue":"Vraag naar deze outfit",
   "Nouvelle collaboration":"Nieuwe samenwerking",
   "Équipementier vestimentaire et matériel":"Leverancier van sportkleding en materiaal",
   "Demander des informations":"Informatie aanvragen","Faire le test express →":"Doe de snelle test →","Voir les tarifs":"Bekijk de tarieven",
