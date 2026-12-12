@@ -233,6 +233,7 @@ function renderMap(){
   function show(r,pin){
     for(const other of pins)other.setAttribute('aria-pressed',String(other===pin));
     const info=node('div');info.setAttribute('aria-live','polite');
+    const visual=node('div');visual.className='guide-visual';visual.append(photo(r,false));
     const eyebrow=node('p','Sur le terrain');eyebrow.className='eyebrow';
     const price=node('p',money(r.price)+' · Prix public Macron Europe');
     price.className='guide-price';
@@ -255,7 +256,7 @@ function renderMap(){
     const trial=button('Demander un essai',()=>selectForRequest(r));trial.className='primary';
     const detail=button('Fiche complète',()=>openProduct(r));
     controls.append(trial,cmp,detail,link('Voir le comparateur','#comparer'));
-    panel.replaceChildren(info,controls,status);
+    panel.replaceChildren(visual,info,controls,status);
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches)info.animate([{opacity:.55},{opacity:1}],200);
   }
   function clearGuideFilters(){if(filters.some(({select})=>select.value)){for(const {select} of filters)select.value='';renderCards()}}
@@ -272,12 +273,19 @@ function renderMap(){
   show(rackets.find(r=>r.id===positions[0][0]),pins[0]);
 }
 const featured=[rackets[5],rackets[2],rackets[1]];
+let featuredModel=featured[0];
+$('feature-sheet').onclick=()=>openProduct(featuredModel);
 featured.forEach((r,i)=>{
-  const b=button(r.name,()=>{
+  const b=button('',()=>{
+    featuredModel=r;
     $('feature-photo').src=r.photo;$('feature-photo').alt='Macron '+r.name;
     $('feature-name').textContent=r.name;
+    $('feature-profile').textContent=r.style+' · '+level(r);
+    document.querySelector('.hero-edition').textContent='0'+(i+1);
     for(const choice of $('hero-photos').children)choice.setAttribute('aria-pressed',String(choice===b));
   });
+  const thumb=photo(r);thumb.alt='';
+  b.append(thumb,node('span',r.name));
   b.setAttribute('aria-pressed',String(i===0));
   $('hero-photos').append(b);
 });

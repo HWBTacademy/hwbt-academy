@@ -172,3 +172,40 @@ header a{text-decoration:none;color:#eee8dd;font-weight:600}
 .compare-tray a{display:grid;place-items:center;min-height:44px;padding:7px 10px;text-decoration:none;text-align:center;line-height:1.2}
 #comparison th button{display:block;font-size:.8rem;margin-top:8px}
 body:has(.compare-tray:not([hidden])) footer{padding-bottom:100px}
+
+/* Court edition */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding-block:clamp(25px,5vw,76px);background:radial-gradient(ellipse at 75% 35%,#4c321d,transparent 58%),#0e0c0a;gap:clamp(20px,4vw,70px)}
+.hero::before{content:'';position:absolute;z-index:-1;inset:12% 2% -34% 39%;border:1px solid #ba925b55;background:linear-gradient(90deg,transparent 49.8%,#ba925b55 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#ba925b55 50%,transparent 50.2%);transform:perspective(650px) rotateX(38deg) rotateZ(-14deg);pointer-events:none}
+.hero h1{font-size:clamp(3.35rem,7.3vw,8rem);text-wrap:balance}
+.hero h1 em{background:linear-gradient(112deg,#fbd7a2,#b98043);color:transparent;background-clip:text}
+.hero-kicker{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.hero-kicker span{border:1px solid #98774c;padding:3px 7px;border-radius:20px;font-size:.66rem}
+.hero-copy .actions a.primary{box-shadow:0 6px 24px #dca15835}
+.hero-photos{background:#eee;border-radius:16px 3px 16px 3px;border-color:#deb77d;box-shadow:0 20px 55px #0008}
+.hero-photos img#feature-photo{position:relative;z-index:1;mix-blend-mode:multiply;padding:10px 12px 73px;aspect-ratio:1.16}
+.hero-photos::after{z-index:2;height:25%;background:linear-gradient(transparent,#120e0bf5 67%)}
+.hero-photos figcaption{z-index:3;display:flex;justify-content:space-between;align-items:end;gap:8px}
+.hero-photos figcaption div{display:grid;min-width:0}
+.hero-edition{position:absolute;top:3%;left:5%;font:clamp(4rem,11vw,10rem)/1 'Bebas Neue',sans-serif;color:#86623c33;pointer-events:none}
+.feature-sheet{min-height:44px;background:#1f170f;font-size:.75rem;white-space:nowrap}
+.feature-controls button{display:flex;align-items:center;justify-content:flex-start;gap:6px;line-height:1.2;text-align:left;background:#1d1712}
+.feature-controls img{flex:none;width:clamp(24px,4vw,43px);height:auto;aspect-ratio:1;object-fit:contain;background:#eee;border-radius:3px}
+.route-strip a span{color:#f7ce91}
+#map{background:radial-gradient(ellipse at 35% 35%,#403021,transparent 67%),#100e0c}
+.guide-plot{border-radius:8px;background:linear-gradient(90deg,transparent 49.8%,#e0ad665e 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#e0ad665e 50%,transparent 50.2%),repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),#b69b6b27 calc(10% - 1px) 10%),repeating-linear-gradient(transparent 0 calc(10% - 1px),#b69b6b27 calc(10% - 1px) 10%),linear-gradient(155deg,#624122,#211811 53%,#231c15)}
+.guide-detail{border-radius:8px;box-shadow:0 14px 40px #0005}
+.guide-visual{margin:0 0 12px;border-radius:6px;background:#eee}
+.guide-visual img{display:block;width:100%;height:clamp(135px,22vw,235px);object-fit:contain}
+#collection{background:linear-gradient(180deg,#1d1610,#0e0d0b 400px)}
+.card{border-color:#836744}
+.card .product-photo{background:#eee}
+.card:focus-within,.card:hover{border-color:#dfb978}
+.product-body .actions button.primary{background:#e8bc7e!important}
+@media(max-width:720px){
+  .hero h1{font-size:clamp(3.25rem,11vw,5.75rem)}
+  .hero::before{inset:28% -25% -10% 12%}
+  .hero-photos img#feature-photo{aspect-ratio:1.22;padding:8px 8px 67px}
+  .hero-photos figcaption{left:10px;right:10px;bottom:8px}
+  .feature-sheet{padding-inline:7px}
+  .feature-controls button{font-size:.72rem}
+}
