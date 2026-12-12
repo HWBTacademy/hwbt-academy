@@ -125,8 +125,9 @@ function renderCards(){
       if(compare.has(r.id))compare.delete(r.id);
       else if(compare.size<3)compare.add(r.id);
       else {$('catalogue-count').textContent='Maximum trois raquettes. Retire un modèle avant d’en ajouter un.';return}
-      renderComparison();cmp.textContent=compare.has(r.id)?'Retirer du comparateur':'Comparer';cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
+      renderComparison();
     });
+    cmp.dataset.compareModel=r.id;
     cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
     const detail=button('Voir la fiche ↗',()=>openProduct(r));detail.className='primary';
     a.append(detail,cmp);
@@ -150,10 +151,23 @@ function renderComparison(){
   syncGuideCompare();
   const root=$('comparison');root.replaceChildren();
   const list=rackets.filter(r=>compare.has(r.id));
+  $('compare-tray').hidden=!list.length;
+  $('compare-count').textContent=list.length+' / 3 raquettes à comparer';
+  $('compare-models').textContent=list.map(r=>r.name).join(' · ');
+  document.querySelectorAll('[data-compare-model]').forEach(b=>{
+    const active=compare.has(b.dataset.compareModel);
+    b.textContent=active?'Retirer du comparateur':'Comparer';
+    b.setAttribute('aria-pressed',String(active));
+  });
   if(!list.length){root.append(node('p','Sélectionne jusqu’à trois modèles depuis la collection.'));return}
   const wrap=node('div');wrap.className='scroll';wrap.tabIndex=0;
   const table=node('table');const head=node('tr');head.append(node('th','Critère'));
-  for(const r of list){const th=node('th',r.name);th.scope='col';th.append(photo(r));head.append(th)}
+  for(const r of list){
+    const th=node('th',r.name);th.scope='col';
+    const remove=button('Retirer',()=>{compare.delete(r.id);renderComparison();root.querySelector('button')?.focus()});
+    remove.setAttribute('aria-label','Retirer '+r.name+' du comparateur');
+    th.append(photo(r),remove);head.append(th);
+  }
   const thead=node('thead');thead.append(head);table.append(thead);
   const tbody=node('tbody');
   for(const [label,get] of specs){

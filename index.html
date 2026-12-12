@@ -507,6 +507,15 @@ section[id]{scroll-margin-top:86px}
 .shop-back-thumb span{position:absolute;left:5px;bottom:4px;padding:2px 5px;background:rgba(5,5,5,.78);color:#d9b66c;font-family:'Inter',sans-serif;font-size:7px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
 .shop-order{display:flex;align-items:center;justify-content:center;width:100%;margin-top:auto;padding:12px 10px;border:1px solid rgba(196,158,80,.45);color:#d9b66c;text-decoration:none;font-family:'Inter',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;transition:background .2s,color .2s}
 .shop-order:hover{background:#c49e50;color:#090806}
+.shop-looks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:12px;margin:18px 0 30px}
+.shop-look{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid #83683f;background:#211a12}
+.shop-look h3{margin:0;font:400 clamp(24px,4vw,36px)/1 'Bebas Neue',sans-serif;color:#f8ecd9}
+.shop-look p{margin:0 0 5px;color:#e3d6c1;font-size:14px}
+.shop-look strong{color:#e6b96f;font-size:18px}
+.shop-look .shop-order{font-size:11px;min-height:44px;text-align:center}
+.shop-look-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.shop-look-images img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#151411}
+.shop-look-info{color:#e3d6c1;font-size:14px}
 @media(max-width:768px){
   body{background:#050505;color:#fff}
   .reveal{opacity:1!important;transform:none!important}
@@ -1016,6 +1025,28 @@ section[id]{scroll-margin-top:86px}
     <div class="s-label reveal fr-only">Shop</div>
     <div class="s-label reveal en-only">Shop</div>
     <h2 class="s-title reveal">HWBT Sportswear</h2>
+    <p class="shop-look-info fr-only">Trois idées de tenues HWBT à composer avec les pièces du Shop. Les prix affichés sont les totaux des deux pièces ; tailles et disponibilités à confirmer sur WhatsApp.</p>
+    <p class="shop-look-info en-only">Three HWBT outfit ideas made from items in the shop. Prices are the totals for both items; confirm sizes and availability via WhatsApp.</p>
+    <div class="shop-looks">
+      <article class="shop-look">
+        <div class="shop-look-images"><img src="assets/img/sportswear-tshirt-competition.webp" alt="" loading="lazy"><img src="assets/img/sportswear-short-technique.webp" alt="" loading="lazy"></div>
+        <h3><span class="fr-only">Tenue compétition</span><span class="en-only">Match outfit</span></h3>
+        <p><span class="fr-only">T-shirt compétition + short technique</span><span class="en-only">Competition T-shirt + technical shorts</span></p><strong>36 €</strong>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20comp%C3%A9tition%20HWBT%20%3A%20T-shirt%20comp%C3%A9tition%20et%20short%20technique.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      </article>
+      <article class="shop-look">
+        <div class="shop-look-images"><img src="assets/img/sportswear-tshirt-entrainement.webp" alt="" loading="lazy"><img src="assets/img/sportswear-short-technique.webp" alt="" loading="lazy"></div>
+        <h3><span class="fr-only">Tenue entraînement</span><span class="en-only">Training outfit</span></h3>
+        <p><span class="fr-only">T-shirt entraînement + short technique</span><span class="en-only">Training T-shirt + technical shorts</span></p><strong>30 €</strong>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20entra%C3%AEnement%20HWBT%20%3A%20T-shirt%20entra%C3%AEnement%20et%20short%20technique.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      </article>
+      <article class="shop-look">
+        <div class="shop-look-images"><img src="assets/img/sportswear-hoodie.webp" alt="" loading="lazy"><img src="assets/img/sportswear-pantalon-coton.webp" alt="" loading="lazy"></div>
+        <h3><span class="fr-only">Tenue après-match</span><span class="en-only">Post-match outfit</span></h3>
+        <p><span class="fr-only">Hoodie Academy + pantalon coton</span><span class="en-only">Academy hoodie + cotton joggers</span></p><strong>45 €</strong>
+        <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20la%20tenue%20apr%C3%A8s-match%20HWBT%20%3A%20hoodie%20Academy%20et%20pantalon%20coton.%20Quelles%20tailles%20sont%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
+      </article>
+    </div>
     <div class="shop-grid reveal">
 
       <div class="shop-item">
@@ -1268,6 +1299,10 @@ function closeMenu(){
 
 // Lang switcher
 const NL_TEXT={
+  "Trois idées de tenues HWBT à composer avec les pièces du Shop. Les prix affichés sont les totaux des deux pièces ; tailles et disponibilités à confirmer sur WhatsApp.":"Drie HWBT-outfits met artikelen uit de shop. De prijs is het totaal voor beide stuks. Vraag maten en beschikbaarheid na via WhatsApp.",
+  "Tenue compétition":"Wedstrijdoutfit","Tenue entraînement":"Trainingsoutfit","Tenue après-match":"Outfit na de wedstrijd",
+  "T-shirt compétition + short technique":"Wedstrijdshirt + technische short","T-shirt entraînement + short technique":"Trainingsshirt + technische short",
+  "Hoodie Academy + pantalon coton":"Academy-hoodie + katoenen joggingbroek","Demander cette tenue":"Vraag naar deze outfit",
   "Nouvelle collaboration":"Nieuwe samenwerking",
   "Équipementier vestimentaire et matériel":"Leverancier van sportkleding en materiaal",
   "Demander des informations":"Informatie aanvragen","Faire le test express →":"Doe de snelle test →","Voir les tarifs":"Bekijk de tarieven",

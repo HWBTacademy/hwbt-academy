@@ -166,3 +166,9 @@ header a{text-decoration:none;color:#eee8dd;font-weight:600}
 .guide-pin[aria-pressed=true] img{outline:2px solid #edc78d;outline-offset:2px}
 @media(max-width:720px){.rheon-feature{grid-template-columns:1fr}}
 @media(max-width:480px){.guide-pin{width:74px}.guide-plot{height:580px}.guide-pin img{width:45px}}
+.compare-tray{position:fixed;z-index:5;bottom:12px;left:50%;transform:translateX(-50%);width:min(670px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:10px 12px;background:#1a1612;border:1px solid #a68652;box-shadow:0 6px 26px #000b}
+.compare-tray[hidden]{display:none}
+.compare-tray small{display:block;color:var(--muted);line-height:1.25}
+.compare-tray a{display:grid;place-items:center;min-height:44px;padding:7px 10px;text-decoration:none;text-align:center;line-height:1.2}
+#comparison th button{display:block;font-size:.8rem;margin-top:8px}
+body:has(.compare-tray:not([hidden])) footer{padding-bottom:100px}
