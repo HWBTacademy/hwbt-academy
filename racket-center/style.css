@@ -209,3 +209,18 @@ body:has(.compare-tray:not([hidden])) footer{padding-bottom:100px}
   .feature-sheet{padding-inline:7px}
   .feature-controls button{font-size:.72rem}
 }
+.guide-chart{grid-template-columns:29px minmax(0,1fr);column-gap:8px}
+.guide-y{position:relative;padding:12px 0}
+.guide-y strong{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;color:#c6baaa;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase}
+.guide-x{border-top:1px solid #6f5639;padding-top:8px;margin-top:8px}
+.guide-x strong{color:#c6baaa;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
+.guide-plot{border:1px solid #836848;border-radius:12px;background:linear-gradient(90deg,#cbb08411 1px,transparent 1px) 0 0/10% 12.5%,linear-gradient(#cbb08411 1px,transparent 1px) 0 0/10% 12.5%,radial-gradient(ellipse at 75% 15%,#35271c,#171411 75%)}
+.guide-crosshair{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--active-x,63%) var(--active-y,11%),#f7bd7030,transparent 30%)}
+.guide-crosshair::before,.guide-crosshair::after{content:'';position:absolute;pointer-events:none}
+.guide-crosshair::before{inset:var(--active-y,11%) 0 auto;height:1px;background:#d7ad7460}
+.guide-crosshair::after{inset:0 auto 0 var(--active-x,63%);width:1px;background:#d7ad7460}
+.guide-pin img{border-radius:8px;box-shadow:0 6px 16px #0006}
+.guide-pin span{background:#171411;border-color:#604a32;font-weight:600;box-shadow:0 2px 6px #0005}
+.guide-pin[aria-pressed=true] img{outline:2px solid #f1c681;outline-offset:3px}
+.guide-pin:focus-visible{outline-offset:5px}
+@media(max-width:480px){.guide-chart{grid-template-columns:21px minmax(0,1fr);column-gap:4px}.guide-x strong{letter-spacing:0}}

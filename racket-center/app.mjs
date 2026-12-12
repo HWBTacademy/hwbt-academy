@@ -231,6 +231,8 @@ function renderMap(){
     ['elite-control-ii',47,57],['origin-i',16,78],['aspire-control-ii',47,87]
   ];
   function show(r,pin){
+    grid.style.setProperty('--active-x',pin.style.getPropertyValue('--x'));
+    grid.style.setProperty('--active-y',pin.style.getPropertyValue('--y'));
     for(const other of pins)other.setAttribute('aria-pressed',String(other===pin));
     const info=node('div');info.setAttribute('aria-live','polite');
     const visual=node('div');visual.className='guide-visual';visual.append(photo(r,false));
