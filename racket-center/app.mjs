@@ -1,4 +1,5 @@
-import {rackets,levels,questions,recommend,collection} from './catalogue.mjs';
+import {rackets,levels,questions,recommend,collection} from './catalogue.mjs?v=courtvivant1';
+import {mountCourt} from './court.mjs';
 import {makeCard} from './social.mjs';
 import {whatsAppRequest} from './request-config.mjs';
 const $=id=>document.getElementById(id);
@@ -14,7 +15,6 @@ const specs=[
 ];
 const missing='Non vérifié';
 const compare=new Set(), selections={essai:new Set(),prix:new Set()};
-let syncGuideCompare=()=>{};
 let requestType='essai';
 const action=(text,fn)=>{const a=node('div');a.className='actions';a.append(button(text,fn));return a};
 function selectForRequest(r,type='essai'){
@@ -135,9 +135,9 @@ function renderCards(){
   }));
 }
 const filters=[
-  ['Niveau',['Débutant','Intermédiaire','Confirmé','Junior'],(r,v)=>level(r).toLowerCase().includes(v.toLowerCase())],
+  ['Niveau',['Intermédiaire','Confirmé'],(r,v)=>level(r).toLowerCase().includes(v.toLowerCase())],
   ['Style',['contrôle','polyvalence','puissance'],(r,v)=>r.style===v],
-  ['Matériau',['Fibre de verre','Carbone 3K','Carbone 12K'],(r,v)=>r.material===v],
+  ['Matériau',['Carbone 3K','Carbone 12K'],(r,v)=>r.material===v],
   ['Forme',['Ronde','Hybride','Diamant'],(r,v)=>r.shape===v],
   ['Budget max.',['100','150','200','250','300'],(r,v)=>r.price<=Number(v)]
 ].map(([label,options,match])=>{
@@ -148,7 +148,6 @@ const filters=[
   select.onchange=renderCards;l.append(select);$('filters').append(l);return {select,match};
 });
 function renderComparison(){
-  syncGuideCompare();
   const root=$('comparison');root.replaceChildren();
   const list=rackets.filter(r=>compare.has(r.id));
   $('compare-tray').hidden=!list.length;
@@ -181,6 +180,7 @@ function renderComparison(){
 let step=0;
 const answers=[], current={};
 function renderQuestion(focus=false){
+  if(focus)court?.clearFinder();
   const root=$('quiz');root.replaceChildren();$('results').replaceChildren();
   const p=node('progress');p.max=8;p.value=step+1;p.setAttribute('aria-label','Progression du questionnaire');
   const title=node('h3',questions[step]?.[0]??'Ton matériel actuel');title.tabIndex=-1;
@@ -203,8 +203,9 @@ function renderQuestion(focus=false){
   if(focus)title.focus();
 }
 function renderResults(){
-  const root=$('results');const title=node('h3','Tes recommandations HWBT');title.tabIndex=-1; root.replaceChildren(title,node('p','Score de compatibilité HWBT, pas une note de performance Macron. Le Finder conseille les modèles adultes ; la Next Gen II est traitée séparément dans la collection.'));
+  const root=$('results');const title=node('h3','Tes recommandations HWBT');title.tabIndex=-1; root.replaceChildren(title,node('p','Compatibilité selon tes réponses, pas une note de performance Macron.'));
   const ranked=recommend(answers);
+  if(ranked.length){court?.setFinder(ranked[0].racket.id,answers[2]);root.append(action('Voir mon terrain',()=>court?.showFinder()))}
   for(const [i,{racket:r,score,reasons}] of ranked.entries()){
     const a=node('article');a.append(node('h3',(i===0?'Recommandation · ':'Alternative · ')+r.name+' — '+score+' %'));
     const list=node('ul');for(const reason of reasons)list.append(node('li',reason));
@@ -223,56 +224,15 @@ function renderResults(){
   }
   root.append(node('p','Les caractéristiques donnent une direction. Les sensations font la différence.'),action('Recommencer',()=>{step=0;answers.length=0;Object.keys(current).forEach(key=>delete current[key]);renderQuestion(true)}));title.focus();
 }
-function renderMap(){
-  const grid=$('map-grid'), panel=$('map-detail'), pins=[];
-  // Positions qualitatives relevées visuellement sur la référence fournie.
-  const positions=[
-    ['elite-power-ii',63,11],['aspire-power-ii',63,34],['ignite-i',22,40],
-    ['elite-control-ii',47,57],['origin-i',16,78],['aspire-control-ii',47,87]
-  ];
-  function show(r,pin){
-    for(const other of pins)other.setAttribute('aria-pressed',String(other===pin));
-    const info=node('div');info.setAttribute('aria-live','polite');
-    const visual=node('div');visual.className='guide-visual';visual.append(photo(r,false));
-    const eyebrow=node('p','Sur le terrain');eyebrow.className='eyebrow';
-    const price=node('p',money(r.price)+' · Prix public Macron Europe');
-    price.className='guide-price';
-    info.append(eyebrow,node('h3',r.name),node('p',r.benefits),node('p',r.material+' / EVA '+r.eva),node('p',r.coach),price);
-    const controls=node('div');controls.className='actions';
-    const cmp=button('',()=>{
-      if(compare.has(r.id))compare.delete(r.id);
-      else if(compare.size<3)compare.add(r.id);
-      else {status.textContent='Comparateur plein : retire un modèle depuis la collection.';return}
-      renderComparison();renderCards();sync();
-      status.textContent=compare.has(r.id)?r.name+' ajoutée au comparateur.':r.name+' retirée du comparateur.';
-    });
-    const status=node('p');status.setAttribute('role','status');
-    function sync(){
-      cmp.textContent=compare.has(r.id)?'Retirer du comparateur':'Comparer';
-      cmp.setAttribute('aria-pressed',String(compare.has(r.id)));
-    }
-    syncGuideCompare=sync;
-    sync();
-    const trial=button('Demander un essai',()=>selectForRequest(r));trial.className='primary';
-    const detail=button('Fiche complète',()=>openProduct(r));
-    controls.append(trial,cmp,detail,link('Voir le comparateur','#comparer'));
-    panel.replaceChildren(visual,info,controls,status);
-    if(!matchMedia('(prefers-reduced-motion: reduce)').matches)info.animate([{opacity:.55},{opacity:1}],200);
+const court=mountCourt($('living-court'),{
+  openSheet:id=>{const r=rackets.find(item=>item.id===id);if(r)openProduct(r)},
+  requestTrial:ids=>{
+    for(const id of ids)selections.essai.add(id);
+    requestType='essai';renderSelection();
+    window.open(whatsAppRequest('essai',ids.map(id=>rackets.find(r=>r.id===id).name)),'_blank','noopener,noreferrer');
   }
-  function clearGuideFilters(){if(filters.some(({select})=>select.value)){for(const {select} of filters)select.value='';renderCards()}}
-  $('guide-junior').onclick=clearGuideFilters;
-  for(const [id,x,y] of positions){
-    const r=rackets.find(item=>item.id===id);
-    const pin=button('',()=>show(r,pin));
-    const photoEl=photo(r);photoEl.alt='';
-    pin.append(photoEl,node('span',r.name));pin.className='guide-pin';
-    pin.style.setProperty('--x',x+'%');pin.style.setProperty('--y',y+'%');
-    pin.setAttribute('aria-pressed','false');
-    pins.push(pin);grid.append(pin);
-  }
-  show(rackets.find(r=>r.id===positions[0][0]),pins[0]);
-}
-const featured=[rackets[5],rackets[2],rackets[1]];
+});
+const featured=['elite-power-ii','aspire-control-ii','ignite-i'].map(id=>rackets.find(r=>r.id===id));
 let featuredModel=featured[0];
 $('feature-sheet').onclick=()=>openProduct(featuredModel);
 featured.forEach((r,i)=>{
@@ -290,4 +250,4 @@ featured.forEach((r,i)=>{
   $('hero-photos').append(b);
 });
 $('collection').append(link('Présentation et photos officielles Macron 2026',collection));
-renderCards();renderComparison();renderQuestion();renderMap();renderSelection();
+renderCards();renderComparison();renderQuestion();renderSelection();

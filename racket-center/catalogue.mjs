@@ -1,21 +1,11 @@
+import {COURT_MODELS} from './court.mjs';
 export const collection = 'https://about.macron.com/en/news/corporate/macron-padel-2026-collection-rackets';
 export const prices = 'https://www.macron.com/eu/racket-sports-activewear/padel/rackets.html';
 export const media = 'https://about.macron.com/wp-content/uploads/2026/04/';
-const rheon = 'Antivibrations RHEON';
-
-// Données Macron et repères HWBT sont séparés. Un champ inconnu reste null.
-export const rackets = [
-  ['origin-i','Origin I','Origin-I',0,129,'Hybride','Moyen-haut','Fibre de verre',15,null,null,'polyvalence','Souplesse · Confort · Tolérance','À essayer pour gagner en confiance en défense.','À comparer à Ignite si tu recherches une réponse plus vive.'],
-  ['ignite-i','Ignite I','Ignite-I',1,189,'Hybride','Moyen-haut','Carbone 3K',17,'360–370 g','Surface 3D · '+rheon,'polyvalence','Réactivité · Stabilité · Puissance maîtrisée','Un point de départ pour alterner défense et attaque.','Équilibre plus en tête qu’une Elite Control II.'],
-  ['aspire-control-ii','Aspire Control II','Aspire-Control-II',1,249,null,null,'Carbone 3K',28,null,rheon,'contrôle','Précision · Stabilité · Maniabilité','À comparer sur les volées de placement et les sorties de vitre.','Compare-la à la version Power si le smash est ta priorité.'],
-  ['aspire-power-ii','Aspire Power II','Aspire-Power-II',1,249,'Diamant','Haut','Carbone 3K',30,null,rheon,'puissance','Puissance · Stabilité · Réponse ferme','À essayer sur les frappes offensives et les smashs.','L’équilibre haut peut demander plus d’effort dans les échanges rapides.'],
-  ['elite-control-ii','Elite Control II','Elite-Control-II',2,299,'Ronde','Moyen','Carbone 12K',28,null,rheon,'contrôle','Précision · Stabilité · Sensibilité','À tester dans les échanges rapides au filet et en défense.','Moins axée sur la puissance que l’Elite Power II.'],
-  ['elite-power-ii','Elite Power II','Elite-Power-II',2,299,'Diamant','Haut','Carbone 12K',30,null,rheon,'puissance','Puissance · Précision · Réactivité','À essayer si tu disposes déjà d’un geste offensif régulier.','Teste la maniabilité en défense avant de retenir ce modèle.'],
-  ['next-gen-ii','Next Gen II Junior','Next-Gen-II',-1,99,null,null,null,null,null,null,null,'Conçue pour les 7–12 ans','Gamme junior Macron.','Le choix doit aussi tenir compte du gabarit et des sensations du jeune joueur.'],
-].map(([id,name,photo,level,price,shape,balance,material,eva,weight,tech,style,benefits,coach,tradeoff])=>({
-  id,name,level,price,shape,balance,material,eva,weight,tech,style,benefits,coach,tradeoff,
-  photo:new URL('./photos/'+photo+'.jpg',import.meta.url).href,
-  photoSource:media+photo+'.jpg',
+export const rackets=Object.entries(COURT_MODELS).map(([id,r])=>({
+  ...r,id,
+  photo:new URL('./photos/'+r.asset+'.jpg',import.meta.url).href,
+  photoSource:media+r.asset+'.jpg',
   source:'https://www.macron.com/it/'+id+'-padel-racket.html',
   availability:'À confirmer par HWBT'
 }));
