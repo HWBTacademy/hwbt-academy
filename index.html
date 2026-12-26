@@ -6,12 +6,16 @@
 <meta name="description" content="HWBT Academy — Méthode de padel, 4 piliers, 12 profils et suivi personnalisé à Argayon (Nivelles)."/>
 <title>HWBT Academy | Hard Work Beats Talent</title>
 <link rel="canonical" href="https://hwbtacademy.be/"/>
-<meta name="theme-color" content="#050505"/>
+<meta name="theme-color" content="#0B0B0F"/>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="HWBT Academy | Coaching padel à Argayon (Nivelles)"/>
-<meta property="og:description" content="Une méthode claire et personnalisée pour comprendre ton jeu et progresser durablement."/>
+<meta property="og:description" content="Cours jeunes, adultes, particuliers et duo à Argayon (Nivelles). Coaching personnalisé, HWBT Sportswear et Macron Padel."/>
 <meta property="og:url" content="https://hwbtacademy.be/"/>
 <meta property="og:image" content="https://hwbtacademy.be/assets/img/og-hwbt.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="HWBT Academy — Hard Work Beats Talent"/>
+<meta property="og:locale" content="fr_BE"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="icon" href="assets/img/logo-hwbt-clean-v3.webp" type="image/webp"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -26,6 +30,7 @@
   "image":"https://hwbtacademy.be/assets/img/og-hwbt.jpg",
   "description":"Coaching de padel personnalisé à Argayon (Nivelles), basé sur quatre piliers de progression.",
   "areaServed":"Nivelles, Belgique",
+  "address":{"@type":"PostalAddress","streetAddress":"Vieux Chemin de Seneffe 21","postalCode":"1400","addressLocality":"Nivelles","addressCountry":"BE"},
   "priceRange":"€€",
   "founder":{"@type":"Person","name":"Thomas Demarbaix"},
   "availableLanguage":["fr","nl","en"]
@@ -618,6 +623,7 @@ section[id]{scroll-margin-top:86px}
   .section{padding-left:16px;padding-right:16px}
 }
 </style>
+<link rel="stylesheet" href="assets/hub.css?v=1"/>
 </head>
 <body class="home-page">
 
@@ -625,55 +631,22 @@ section[id]{scroll-margin-top:86px}
 <!-- ⚠️ REMPLACE 32498088771 par ton vrai numéro WhatsApp sans + ni espaces — ex: 32478123456 -->
 <div class="lang-fr" id="site" style="opacity:1;position:relative;z-index:1">
 
-  <!-- LANG BAR -->
-  <div class="lang-bar">
-    <button class="lbtn active" id="btn-fr" onclick="setLang('fr')">FR</button>
-    <button class="lbtn" id="btn-nl" onclick="setLang('nl')">NL</button>
-    <button class="lbtn" id="btn-en" onclick="setLang('en')">EN</button>
-  </div>
-
-  <!-- NAV -->
-  <nav class="nav">
-    <ul class="nav-links">
-      <li><a href="#histoire" class="fr-only">Mon histoire</a><a href="#histoire" class="en-only">My story</a></li>
-      <li><a href="methodologie.html" class="fr-only">Méthode HWBT</a><a href="methodologie.html" class="en-only">HWBT Method</a></li>
-    </ul>
-    <!-- LOGO centré -->
-    <a class="nav-logo" href="index.html" aria-label="Accueil HWBT Academy">
-      <span class="brand-mini" aria-hidden="true"><img src="assets/img/logo-hwbt-transparent.png" alt=""/></span>
-    </a>
-    <div style="display:flex;align-items:center;gap:18px">
-      <ul class="nav-links">
-        <li><a href="#tarifs" class="fr-only">Tarifs</a><a href="#tarifs" class="en-only">Pricing</a></li>
-        <li><a href="#shop" class="fr-only">Shop</a><a href="#shop" class="en-only">Shop</a></li>
-        <li><a href="#contact" class="fr-only">Contact</a><a href="#contact" class="en-only">Contact</a></li>
-      </ul>
-      <button class="nav-cta fr-only" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Rejoindre</button>
-      <button class="nav-cta en-only" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Join</button>
-      <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+  <nav class="nav hub-nav">
+    <div class="hub-brand"><a class="nav-logo" href="index.html" aria-label="HWBT Academy"><span class="brand-mini"><img src="assets/img/logo-hwbt-transparent.png" alt="HWBT Academy"/></span></a>
+      <div class="hub-languages" aria-label="Langues / Talen / Languages"><button class="lbtn active" id="btn-fr" onclick="setLang('fr')" type="button">FR</button><button class="lbtn" id="btn-nl" onclick="setLang('nl')" type="button">NL</button><button class="lbtn" id="btn-en" onclick="setLang('en')" type="button">EN</button></div>
     </div>
+    <ul class="nav-links"><li><a href="#histoire"><span data-lang="fr">Mon histoire</span><span data-lang="nl">Mijn verhaal</span><span data-lang="en">My story</span></a></li><li><a href="methodologie.html"><span data-lang="fr">Méthode HWBT</span><span data-lang="nl">HWBT-methode</span><span data-lang="en">HWBT Method</span></a></li><li><a href="#tarifs"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a></li><li><a href="#equipement"><span data-lang="fr">Équipement</span><span data-lang="nl">Uitrusting</span><span data-lang="en">Equipment</span></a></li><li><a href="#contact">Contact</a></li></ul>
+    <div class="hub-nav-actions"><div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div><a class="hub-btn nav-cta" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20des%20informations%20sur%20HWBT%20Academy." target="_blank" rel="noopener">WhatsApp</a><button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
   </nav>
-
-  <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobile-menu">
     <button class="menu-close" type="button" onclick="closeMenu()" aria-label="Fermer le menu">×</button>
-    <div class="mobile-lang" aria-label="Choisir la langue">
-      <button type="button" onclick="setLang('fr');closeMenu()">FR</button>
-      <button type="button" onclick="setLang('nl');closeMenu()">NL</button>
-      <button type="button" onclick="setLang('en');closeMenu()">EN</button>
-    </div>
-    <a href="#histoire" onclick="closeMenu()" class="fr-only">Mon histoire</a>
-    <a href="#histoire" onclick="closeMenu()" class="en-only">My story</a>
-    <a href="methodologie.html" onclick="closeMenu()" class="fr-only">Méthode HWBT</a>
-    <a href="methodologie.html" onclick="closeMenu()" class="en-only">HWBT Method</a>
-    <a href="#tarifs" onclick="closeMenu()" class="fr-only">Tarifs</a>
-    <a href="#tarifs" onclick="closeMenu()" class="en-only">Pricing</a>
-    <a href="#shop" onclick="closeMenu()">Shop</a>
+    <a href="#histoire" onclick="closeMenu()"><span data-lang="fr">Mon histoire</span><span data-lang="nl">Mijn verhaal</span><span data-lang="en">My story</span></a>
+    <a href="methodologie.html" onclick="closeMenu()"><span data-lang="fr">Méthode HWBT</span><span data-lang="nl">HWBT-methode</span><span data-lang="en">HWBT Method</span></a>
+    <a href="#tarifs" onclick="closeMenu()"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a>
+    <a href="#equipement" onclick="closeMenu()"><span data-lang="fr">Équipement</span><span data-lang="nl">Uitrusting</span><span data-lang="en">Equipment</span></a>
     <a href="#contact" onclick="closeMenu()">Contact</a>
-    <button class="mm-cta fr-only" onclick="closeMenu();document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Demander une séance d'essai</button>
-    <button class="mm-cta en-only" onclick="closeMenu();document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Request a trial session</button>
+    <a href="racket-center/" onclick="closeMenu()">Macron Racket Center</a>
+    <div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div>
   </div>
 
   <!-- HERO -->
@@ -766,11 +739,11 @@ section[id]{scroll-margin-top:86px}
       <div class="hero-btns">
         <button class="btn-gold fr-only" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Demander des informations</button>
         <button class="btn-gold en-only" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Request information</button>
-        <button class="btn-ghost fr-only" onclick="window.location.href='quiz.html'">Faire le test express →</button>
-        <button class="btn-ghost en-only" onclick="window.location.href='quiz.html'">Take the express test →</button>
+        <a class="btn-ghost" href="#equipement" style="text-decoration:none"><span data-lang="fr">Découvrir l’équipement</span><span data-lang="nl">Ontdek de uitrusting</span><span data-lang="en">Explore equipment</span></a>
         <button class="btn-ghost fr-only" onclick="document.getElementById('tarifs').scrollIntoView({behavior:'smooth'})">Voir les tarifs</button>
         <button class="btn-ghost en-only" onclick="document.getElementById('tarifs').scrollIntoView({behavior:'smooth'})">View pricing</button>
       </div>
+      <div class="hub-socials hero-socials"><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20des%20informations%20sur%20HWBT%20Academy." target="_blank" rel="noopener noreferrer">WhatsApp</a><div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div></div>
       <div class="hero-scroll">
         <div class="hs-txt">scroll</div>
         <div class="hs-line"></div>
@@ -840,9 +813,9 @@ section[id]{scroll-margin-top:86px}
 
         <!-- Stats 3 cols -->
         <div class="cn-stats">
-          <div class="cn-stat"><div class="cn-stat-n" id="s1">0</div><div class="cn-stat-l fr-only">Piliers</div><div class="cn-stat-l en-only">Pillars</div></div>
-          <div class="cn-stat"><div class="cn-stat-n" id="s2">0</div><div class="cn-stat-l fr-only">Profils</div><div class="cn-stat-l en-only">Profiles</div></div>
-          <div class="cn-stat"><div class="cn-stat-n" id="s3">0</div><div class="cn-stat-l fr-only">Aspects</div><div class="cn-stat-l en-only">Aspects</div></div>
+          <div class="cn-stat"><div class="cn-stat-n" id="s1">4</div><div class="cn-stat-l fr-only">Piliers</div><div class="cn-stat-l en-only">Pillars</div></div>
+          <div class="cn-stat"><div class="cn-stat-n" id="s2">12</div><div class="cn-stat-l fr-only">Profils</div><div class="cn-stat-l en-only">Profiles</div></div>
+          <div class="cn-stat"><div class="cn-stat-n" id="s3">36</div><div class="cn-stat-l fr-only">Aspects</div><div class="cn-stat-l en-only">Aspects</div></div>
         </div>
 
         <div class="cn-divider">
@@ -907,8 +880,7 @@ section[id]{scroll-margin-top:86px}
     <div class="macron-inner">
       <p class="macron-label"><span class="fr-only">Nouvelle collaboration</span><span class="en-only">New collaboration</span></p>
       <h2 class="macron-title" id="macron-title">HWBT Academy <span>× Macron</span></h2>
-      <p class="macron-copy fr-only">Équipementier vestimentaire et matériel</p>
-      <p class="macron-copy en-only">Apparel and equipment supplier</p>
+      <a class="hub-btn" href="#equipement"><span data-lang="fr">Découvrir notre univers équipement →</span><span data-lang="nl">Ontdek onze uitrusting →</span><span data-lang="en">Explore our equipment →</span></a>
     </div>
   </section>
 
@@ -991,42 +963,28 @@ section[id]{scroll-margin-top:86px}
       <div class="pillar"><div class="p-big">P</div><div class="p-idx fr-only">Pilier 04</div><div class="p-idx en-only">Pillar 04</div><div class="p-name fr-only">Physique</div><div class="p-name en-only">Physical</div><div class="p-bar"></div><div class="p-desc fr-only">Mobilité, explosivité et récupération optimisée pour le padel haute intensité.</div><div class="p-desc en-only">Mobility, explosiveness and recovery for high-intensity padel.</div><div class="p-note">mobilité + récupération</div></div>
     </div>
     <div class="stats-row reveal">
-      <div class="sb"><span class="sb-n" id="c1">0</span><div class="sb-l fr-only">Piliers structurants</div><div class="sb-l en-only">Structural pillars</div></div>
-      <div class="sb"><span class="sb-n" id="c2">0</span><div class="sb-l fr-only">Profils joueurs</div><div class="sb-l en-only">Player profiles</div></div>
-      <div class="sb"><span class="sb-n" id="c3">0</span><div class="sb-l fr-only">Aspects mesurés</div><div class="sb-l en-only">Aspects measured</div></div>
+      <div class="sb"><span class="sb-n" id="c1">4</span><div class="sb-l fr-only">Piliers structurants</div><div class="sb-l en-only">Structural pillars</div></div>
+      <div class="sb"><span class="sb-n" id="c2">12</span><div class="sb-l fr-only">Profils joueurs</div><div class="sb-l en-only">Player profiles</div></div>
+      <div class="sb"><span class="sb-n" id="c3">36</span><div class="sb-l fr-only">Aspects mesurés</div><div class="sb-l en-only">Aspects measured</div></div>
     </div>
     <a class="method-cta fr-only" href="methodologie.html">Découvrir toute la méthodologie →</a>
     <a class="method-cta en-only" href="methodologie.html">Explore the full methodology →</a>
   </section>
 
-  <!-- TARIFS -->
-  <section class="section" id="tarifs">
-    <div class="s-label reveal fr-only">Tarifs</div>
-    <div class="s-label reveal en-only">Pricing</div>
-    <h2 class="s-title reveal fr-only">Choisis ta formule</h2>
-    <h2 class="s-title reveal en-only">Choose your plan</h2>
-    <p class="pricing-intro reveal fr-only">Des cours structurés pour les joueurs qui souhaitent progresser avec sérieux et se préparer progressivement à la compétition, dans un cadre bienveillant adapté à chacun.</p>
-    <p class="pricing-intro reveal en-only">Structured lessons for players who want to progress with purpose and gradually prepare for competition, in a supportive environment adapted to each individual.</p>
-    <div class="pricing reveal">
-      <div class="pc"><div class="pc-type">1 × 1 h 30 / <span class="fr-only">semaine</span><span class="en-only">week</span></div><div class="pc-price">300€*</div><div class="pc-unit fr-only">10 cours</div><div class="pc-unit en-only">10 lessons</div><div class="pc-group fr-only">Groupe de 3 ou 4 personnes</div><div class="pc-group en-only">Group of 3 or 4 people</div><a class="pc-action" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20souhaite%20reserver%20la%20formule%20de%2010%20cours%20HWBT." target="_blank" rel="noopener"><span class="fr-only">Choisir cette formule</span><span class="en-only">Choose this plan</span></a></div>
-      <div class="pc feat"><div class="pc-type">2 × 1 h 30 / <span class="fr-only">semaine</span><span class="en-only">week</span></div><div class="pc-price">500€*</div><div class="pc-unit fr-only">20 cours</div><div class="pc-unit en-only">20 lessons</div><div class="pc-group fr-only">Groupe de 3 ou 4 personnes</div><div class="pc-group en-only">Group of 3 or 4 people</div><a class="pc-action" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20souhaite%20reserver%20la%20formule%20de%2020%20cours%20HWBT." target="_blank" rel="noopener"><span class="fr-only">Choisir cette formule</span><span class="en-only">Choose this plan</span></a></div>
-      <div class="pc"><div class="pc-type fr-only">Créneaux proposés*</div><div class="pc-type en-only">Proposed time slots*</div><ul class="pc-slots"><li class="fr-only">Lundi 16 h 30 – 18 h 00</li><li class="en-only">Monday 4:30–6:00 pm</li><li class="fr-only">Jeudi 16 h 30 – 18 h 00</li><li class="en-only">Thursday 4:30–6:00 pm</li><li class="fr-only">Vendredi 16 h 30 – 18 h 00</li><li class="en-only">Friday 4:30–6:00 pm</li><li class="fr-only">Samedi après-midi</li><li class="en-only">Saturday afternoon</li><li class="fr-only">Dimanche toute la journée</li><li class="en-only">Sunday all day</li></ul></div>
-    </div>
-    <div class="flex-courses reveal">
-      <div class="flex-course"><strong class="fr-only">Cours particulier</strong><strong class="en-only">Private lesson</strong><div class="course-price">80€</div><div class="course-detail fr-only">1 h 30 · Horaire flexible</div><div class="course-detail en-only">1 h 30 · Flexible schedule</div><a class="course-book" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20souhaite%20reserver%20un%20cours%20particulier%20de%201h30%20a%2080%20euros." target="_blank" rel="noopener"><span class="fr-only">Demander un créneau</span><span class="en-only">Request a time slot</span></a></div>
-      <div class="flex-course"><strong class="fr-only">Cours à deux</strong><strong class="en-only">Lesson for two</strong><div class="course-price">40€ <small class="fr-only">/ personne</small><small class="en-only">/ person</small></div><div class="course-detail fr-only">1 h 30 · Horaire flexible</div><div class="course-detail en-only">1 h 30 · Flexible schedule</div><a class="course-book" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20nous%20souhaitons%20reserver%20un%20cours%20a%20deux%20de%201h30%20a%2040%20euros%20par%20personne." target="_blank" rel="noopener"><span class="fr-only">Demander un créneau</span><span class="en-only">Request a time slot</span></a></div>
-    </div>
-    <div class="pricing-periods reveal">
-      <div class="fr-only">Lieu : Argayon (Nivelles).</div><div class="en-only">Location: Argayon (Nivelles).</div>
-      <div class="fr-only">* Créneaux proposés uniquement pour les cours jeunes HWBT.</div><div class="en-only">* Proposed time slots apply only to HWBT youth lessons.</div>
-      <div class="fr-only">* Terrain inclus dans tous les tarifs.</div><div class="en-only">* Court included in all prices.</div>
-    </div>
-  </section>
+  <section class="section hub-section" id="pour-qui-hwbt"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Pour qui c’est fait</span><span data-lang="nl">Voor wie is HWBT?</span><span data-lang="en">Who it’s for</span></h2><div class="hub-grid two"><article class="hub-card"><h3><span data-lang="fr">HWBT, c'est pour toi si…</span><span data-lang="nl">HWBT is iets voor jou als…</span><span data-lang="en">HWBT is for you if…</span></h3><p><span data-lang="fr">Tu veux comprendre ton jeu, accepter de te remettre en question et progresser séance après séance — peu importe ton niveau de départ.</span><span data-lang="nl">Je jouw spel echt wilt begrijpen, jezelf in vraag durft te stellen en sessie na sessie vooruit wilt gaan — ongeacht je startniveau.</span><span data-lang="en">You want to understand your game, challenge yourself, and make real progress session after session — whatever your starting level.</span></p></article><article class="hub-card"><h3><span data-lang="fr">Ce n'est pas pour toi si…</span><span data-lang="nl">Het is niets voor jou als…</span><span data-lang="en">It's not for you if…</span></h3><p><span data-lang="fr">Tu cherches juste à taper la balle une heure sans consignes ni remise en question. Il existe plein de très bons cours loisirs pour ça. Ici, on prend du plaisir, mais on vient pour bosser.</span><span data-lang="nl">Je gewoon een uurtje een balletje wilt slaan zonder richtlijnen of uitdaging. Daar bestaan genoeg leuke recreatieve lessen voor. Hier maken we plezier, maar we komen om te werken.</span><span data-lang="en">You just want to hit balls for an hour without direction or feedback. There are plenty of great casual classes for that. Here, we enjoy the game, but we show up to work.</span></p></article></div></div></section>
+  <section class="section hub-section" id="tarifs"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Choisis ta formule</span><span data-lang="nl">Kies je formule</span><span data-lang="en">Choose your plan</span></h2><div class="hub-band"><span data-lang="fr">Saison 2026–2027 · Argayon (Nivelles) — Il reste quelques places en groupes adultes et quelques créneaux en cours particuliers.</span><span data-lang="nl">Seizoen 2026–2027 · Argayon (Nijvel) — Er zijn nog enkele plaatsen in volwassenengroepen en enkele momenten voor privélessen.</span><span data-lang="en">Season 2026–2027 · Argayon (Nivelles) — A few places remain in adult groups and a few private lesson slots are available.</span></div><div class="hub-grid">
+<article class="hub-card"><h3><span data-lang="fr">Cours Jeunes</span><span data-lang="nl">Jeugdlessen</span><span data-lang="en">Youth lessons</span></h3><p><span data-lang="fr">Groupes de 3 à 4 joueurs</span><span data-lang="nl">Groepen van 3 tot 4 spelers</span><span data-lang="en">Groups of 3–4 players</span></p><div class="hub-offer"><strong><span data-lang="fr">1 × 1 h 30 / semaine</span><span data-lang="nl">1 × 1 u 30 / week</span><span data-lang="en">1 × 1 h 30 / week</span></strong><div class="hub-price">300€</div><p><span data-lang="fr">10 cours de 1 h 30</span><span data-lang="nl">10 lessen van 1 u 30</span><span data-lang="en">10 lessons of 1 h 30</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20souhaite%20des%20infos%20sur%20la%20formule%20jeunes%2010%20cours." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div><div class="hub-offer"><strong><span data-lang="fr">2 × 1 h 30 / semaine</span><span data-lang="nl">2 × 1 u 30 / week</span><span data-lang="en">2 × 1 h 30 / week</span></strong><div class="hub-price">500€</div><p><span data-lang="fr">20 cours de 1 h 30</span><span data-lang="nl">20 lessen van 1 u 30</span><span data-lang="en">20 lessons of 1 h 30</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20souhaite%20des%20infos%20sur%20la%20formule%20jeunes%2020%20cours." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div><strong><span data-lang="fr">Créneaux jeunes</span><span data-lang="nl">Jeugdmomenten</span><span data-lang="en">Youth time slots</span></strong><ul><li><span data-lang="fr">Lundi, jeudi et vendredi · 16 h 30–18 h</span><span data-lang="nl">Maandag, donderdag en vrijdag · 16.30–18 u</span><span data-lang="en">Monday, Thursday and Friday · 4:30–6 pm</span></li><li><span data-lang="fr">Samedi après-midi</span><span data-lang="nl">Zaterdagnamiddag</span><span data-lang="en">Saturday afternoon</span></li><li><span data-lang="fr">Dimanche toute la journée</span><span data-lang="nl">Zondag de hele dag</span><span data-lang="en">Sunday all day</span></li></ul></article>
+<article class="hub-card"><h3><span data-lang="fr">Cours Adultes</span><span data-lang="nl">Volwassenenlessen</span><span data-lang="en">Adult lessons</span></h3><p><span data-lang="fr">Groupes de 3 à 4 joueurs</span><span data-lang="nl">Groepen van 3 tot 4 spelers</span><span data-lang="en">Groups of 3–4 players</span> · <span data-lang="fr">En soirée / week-end</span><span data-lang="nl">’s Avonds / in het weekend</span><span data-lang="en">Evenings / weekends</span></p><div class="hub-offer"><strong><span data-lang="fr">Pack 10 séances</span><span data-lang="nl">Pakket 10 lessen</span><span data-lang="en">10-session pack</span></strong><div class="hub-price">300€</div><p><span data-lang="fr">10 cours de 1 h 30</span><span data-lang="nl">10 lessen van 1 u 30</span><span data-lang="en">10 lessons of 1 h 30</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20souhaite%20des%20infos%20sur%20le%20pack%20adultes%2010%20s%C3%A9ances." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div><div class="hub-offer"><strong><span data-lang="fr">Pack 20 séances</span><span data-lang="nl">Pakket 20 lessen</span><span data-lang="en">20-session pack</span></strong><div class="hub-price">500€</div><p><span data-lang="fr">20 cours de 1 h 30</span><span data-lang="nl">20 lessen van 1 u 30</span><span data-lang="en">20 lessons of 1 h 30</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20souhaite%20des%20infos%20sur%20le%20pack%20adultes%2020%20s%C3%A9ances." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div></article>
+<article class="hub-card"><h3><span data-lang="fr">Particulier & Duo</span><span data-lang="nl">Privé & Duo</span><span data-lang="en">Private & Duo</span></h3><p><span data-lang="fr">Horaire flexible</span><span data-lang="nl">Flexibele planning</span><span data-lang="en">Flexible scheduling</span></p><div class="hub-offer"><strong><span data-lang="fr">Particulier · 1 h 30</span><span data-lang="nl">Privé · 1 u 30</span><span data-lang="en">Private · 1 h 30</span></strong><div class="hub-price">80€</div><p><span data-lang="fr">Un joueur</span><span data-lang="nl">Eén speler</span><span data-lang="en">One player</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20r%C3%A9server%20un%20cours%20particulier%20de%201h30." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div><div class="hub-offer"><strong>Duo · 1 h 30</strong><div class="hub-price">40€</div><p><span data-lang="fr">Par personne</span><span data-lang="nl">Per persoon</span><span data-lang="en">Per person</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20nous%20voudrions%20r%C3%A9server%20un%20cours%20duo%20de%201h30%20%C3%A0%2040%E2%82%AC%20par%20personne." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander cette formule</span><span data-lang="nl">Deze formule aanvragen</span><span data-lang="en">Request this plan</span></a></div></article>
+</div><p class="hub-copy hub-note"><span data-lang="fr">* Terrain inclus dans tous les tarifs.</span><span data-lang="nl">* Terrein inbegrepen in alle tarieven.</span><span data-lang="en">* Court included in all prices.</span></p><h3 class="hub-subtitle"><span data-lang="fr">Quel est mon niveau ?</span><span data-lang="nl">Wat is mijn niveau?</span><span data-lang="en">What is my level?</span></h3><p class="hub-copy"><span data-lang="fr">Repères indicatifs pour choisir ton groupe.</span><span data-lang="nl">Indicatieve niveaus om je groep te kiezen.</span><span data-lang="en">Indicative levels to help you choose your group.</span></p><table class="hub-table"><tbody><tr><th scope="row"><span data-lang="fr">Débutant</span><span data-lang="nl">Beginner</span><span data-lang="en">Beginner</span></th><td>P100</td></tr><tr><th scope="row"><span data-lang="fr">Intermédiaire</span><span data-lang="nl">Gemiddeld</span><span data-lang="en">Intermediate</span></th><td>P200–P300</td></tr><tr><th scope="row"><span data-lang="fr">Confirmé</span><span data-lang="nl">Gevorderd</span><span data-lang="en">Advanced</span></th><td>P400–P500</td></tr><tr><th scope="row"><span data-lang="fr">Compétiteur</span><span data-lang="nl">Competitiespeler</span><span data-lang="en">Competitive</span></th><td>P500+</td></tr></tbody></table></div></section>
+  <section class="section hub-section" id="equipement"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Équipement & partenaires</span><span data-lang="nl">Uitrusting & partners</span><span data-lang="en">Equipment & partners</span></h2><div class="hub-grid two">
+<article class="hub-card"><img class="hub-photo" src="assets/img/sportswear-tshirt-competition.webp" alt="HWBT Sportswear" loading="lazy"><div class="hub-kicker"><span data-lang="fr">Collection Officielle</span><span data-lang="nl">Officiële collectie</span><span data-lang="en">Official collection</span></div><h3>HWBT Sportswear</h3><p><span data-lang="fr">Tenues d'entraînement, t-shirts de compétition personnalisables (nom & drapeau), shorts et hoodies aux couleurs de l'académie.</span><span data-lang="nl">Trainingskleding, personaliseerbare wedstrijdshirts (naam & vlag), shorts en hoodies in de academiekleuren.</span><span data-lang="en">Training outfits, customisable competition shirts (name & flag), shorts and hoodies in academy colours.</span></p><div class="hub-actions"><a class="hub-btn primary" href="#shop-hwbt"><span data-lang="fr">Voir la collection</span><span data-lang="nl">Bekijk de collectie</span><span data-lang="en">View collection</span></a><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20commander%20des%20articles%20HWBT%20Sportswear." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Accès membres / Commander</span><span data-lang="nl">Ledentoegang / Bestellen</span><span data-lang="en">Member access / Order</span></a></div></article>
+<article class="hub-card"><img class="hub-photo" src="assets/img/macron-look-01.webp" alt="HWBT × Macron" loading="lazy"><div class="hub-kicker"><span data-lang="fr">Partenaire Officiel · HWBT × Macron</span><span data-lang="nl">Officiële partner · HWBT × Macron</span><span data-lang="en">Official partner · HWBT × Macron</span></div><h3><span data-lang="fr">Raquettes Macron Padel</span><span data-lang="nl">Macron Padelrackets</span><span data-lang="en">Macron Padel rackets</span></h3><p><span data-lang="fr">Trouve la raquette adaptée à ton profil joueur (contrôle, polyvalence ou puissance). Conseil personnalisé par Thomas et possibilité de tester les modèles Macron directement sur le terrain à Argayon.</span><span data-lang="nl">Vind het racket dat bij jouw spelerstype past (controle, veelzijdigheid of kracht). Persoonlijk advies van Thomas en test Macron-rackets op het terrein bij Argayon.</span><span data-lang="en">Find the racket that fits your playing profile (control, versatility or power). Personal advice from Thomas and the chance to test Macron models on court at Argayon.</span></p><div class="hub-actions"><a class="hub-btn primary" href="racket-center/"><span data-lang="fr">Découvrir les raquettes Macron</span><span data-lang="nl">Ontdek Macron-rackets</span><span data-lang="en">Discover Macron rackets</span></a><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20un%20conseil%20et%20tester%20une%20raquette%20Macron%20Padel%20%C3%A0%20Argayon." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Tester une raquette sur terrain →</span><span data-lang="nl">Test een racket op het terrein →</span><span data-lang="en">Test a racket on court →</span></a></div></article></div>
+<h3 class="hub-subtitle" id="raquettes-macron"><span data-lang="fr">Trois profils, une raquette adaptée</span><span data-lang="nl">Drie profielen, een passend racket</span><span data-lang="en">Three profiles, one suitable racket</span></h3><div class="hub-grid"><article class="hub-card"><img class="hub-racket" src="racket-center/photos/Aspire-Control-II.jpg" alt="Macron Aspire Control II" loading="lazy"><h3><span data-lang="fr">Contrôle & Précision</span><span data-lang="nl">Controle & Precisie</span><span data-lang="en">Control & Precision</span></h3><p><span data-lang="fr">Sécuriser le jeu et le placement.</span><span data-lang="nl">Veilig spelen en plaatsen.</span><span data-lang="en">Secure your game and placement.</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20un%20conseil%20et%20un%20prix%20pour%20une%20raquette%20Macron%20%3A%20Contr%C3%B4le%20%26%20Pr%C3%A9cision." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander conseil / Prix sur WhatsApp</span><span data-lang="nl">Advies / Prijs via WhatsApp</span><span data-lang="en">Ask for advice / Price on WhatsApp</span></a></article><article class="hub-card"><img class="hub-racket" src="racket-center/photos/Ignite-I.jpg" alt="Macron Ignite I" loading="lazy"><h3><span data-lang="fr">Polyvalence</span><span data-lang="nl">Veelzijdigheid</span><span data-lang="en">Versatility</span></h3><p><span data-lang="fr">Équilibre entre défense et attaque.</span><span data-lang="nl">Balans tussen verdediging en aanval.</span><span data-lang="en">Balance between defence and attack.</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20un%20conseil%20et%20un%20prix%20pour%20une%20raquette%20Macron%20%3A%20Polyvalence." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander conseil / Prix sur WhatsApp</span><span data-lang="nl">Advies / Prijs via WhatsApp</span><span data-lang="en">Ask for advice / Price on WhatsApp</span></a></article><article class="hub-card"><img class="hub-racket" src="racket-center/photos/Elite-Power-II.jpg" alt="Macron Elite Power II" loading="lazy"><h3><span data-lang="fr">Puissance</span><span data-lang="nl">Kracht</span><span data-lang="en">Power</span></h3><p><span data-lang="fr">Pour les joueurs offensifs qui veulent finir le point.</span><span data-lang="nl">Voor aanvallende spelers die het punt willen afmaken.</span><span data-lang="en">For attacking players who want to finish the point.</span></p><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20un%20conseil%20et%20un%20prix%20pour%20une%20raquette%20Macron%20%3A%20Puissance." target="_blank" rel="noopener noreferrer"><span data-lang="fr">Demander conseil / Prix sur WhatsApp</span><span data-lang="nl">Advies / Prijs via WhatsApp</span><span data-lang="en">Ask for advice / Price on WhatsApp</span></a></article></div></div></section>
 
   <!-- OUTILS HWBT -->
   <section class="section" id="shop">
-    <div class="s-label reveal fr-only">Shop</div>
-    <div class="s-label reveal en-only">Shop</div>
+    <div class="s-label"><span data-lang="fr">Les collections</span><span data-lang="nl">De collecties</span><span data-lang="en">The collections</span></div>
     <h2 class="s-title" id="shop-macron"><span class="fr-only">Sélection Macron</span><span class="en-only">Macron selection</span></h2>
     <p class="shop-look-info fr-only">Quatre looks Macron sélectionnés par HWBT Academy. Prix, tailles et disponibilité sur demande.</p>
     <p class="shop-look-info en-only">Four Macron looks selected by HWBT Academy. Pricing, sizes and availability on request.</p>
@@ -1056,7 +1014,8 @@ section[id]{scroll-margin-top:86px}
         <a class="shop-order" href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20le%20look%2004%20de%20la%20s%C3%A9lection%20Macron%20%3A%20Magister%20%C3%97%20Miguel%20IV.%20Quels%20sont%20le%20prix%20et%20les%20tailles%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span class="fr-only">Demander cette tenue</span><span class="en-only">Ask about this outfit</span></a>
       </article>
     </div>
-    <h2 class="s-title">HWBT Sportswear</h2>
+    <h2 class="s-title" id="shop-hwbt">HWBT Sportswear</h2>
+    <p class="hub-copy hub-note"><span data-lang="fr">Les commandes groupées, les tailles et le stock en temps réel sont gérés via l'espace membres privé HWBT Sportswear ou directement sur WhatsApp.</span><span data-lang="nl">Groepsbestellingen, maten en actuele voorraad worden beheerd via de besloten ledenruimte HWBT Sportswear of rechtstreeks via WhatsApp.</span><span data-lang="en">Group orders, sizes and real-time stock are managed through the private HWBT Sportswear members area or directly via WhatsApp.</span></p>
     <div class="shop-grid reveal">
 
       <div class="shop-item">
@@ -1228,6 +1187,9 @@ section[id]{scroll-margin-top:86px}
     </div>
   </section>
 
+  <section class="section hub-section" id="vie-academie"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Sur le terrain — La vie de l'académie</span><span data-lang="nl">Op het terrein — Het leven van de academy</span><span data-lang="en">On court — Academy life</span></h2><div class="hub-grid"><article class="hub-card"><img class="hub-photo" src="assets/img/macron-esprit-equipe.webp" alt="Jeunes & esprit d’équipe" loading="lazy"><h3><span data-lang="fr">Jeunes & esprit d’équipe</span><span data-lang="nl">Jeugd & teamgeest</span><span data-lang="en">Youth & team spirit</span></h3><p><span data-lang="fr">Retrouve les actualités et les résultats des jeunes sur nos réseaux.</span><span data-lang="nl">Volg het jeugdnieuws en de resultaten op onze sociale media.</span><span data-lang="en">Follow youth news and results on our social channels.</span></p></article><article class="hub-card"><img class="hub-photo" src="assets/img/macron-entrainement.webp" alt="Coaching sur le terrain" loading="lazy"><h3><span data-lang="fr">Coaching sur le terrain</span><span data-lang="nl">Coaching op het terrein</span><span data-lang="en">On-court coaching</span></h3><p><span data-lang="fr">Des moments de travail, de partage et de progression.</span><span data-lang="nl">Momenten van training, samenwerking en groei.</span><span data-lang="en">Moments of practice, teamwork and progress.</span></p></article><article class="hub-card"><img class="hub-photo" src="assets/img/macron-look-03.webp" alt="HWBT × Macron" loading="lazy"><h3><span data-lang="fr">HWBT × Macron</span><span data-lang="nl">HWBT × Macron</span><span data-lang="en">HWBT × Macron</span></h3><p><span data-lang="fr">Découvre notre collaboration et nos sélections.</span><span data-lang="nl">Ontdek onze samenwerking en selecties.</span><span data-lang="en">Discover our collaboration and selections.</span></p></article></div><div class="hub-actions hub-social-row"><a class="hub-btn primary" href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer"><span data-lang="fr">Suivre sur Instagram ↗</span><span data-lang="nl">Volg op Instagram ↗</span><span data-lang="en">Follow on Instagram ↗</span></a><a class="hub-btn" href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer"><span data-lang="fr">Suivre sur Facebook ↗</span><span data-lang="nl">Volg op Facebook ↗</span><span data-lang="en">Follow on Facebook ↗</span></a></div></div></section>
+  <section class="section hub-section" id="faq"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Questions fréquentes</span><span data-lang="nl">Veelgestelde vragen</span><span data-lang="en">Frequently asked questions</span></h2><div class="hub-faq"><details><summary><span data-lang="fr">Où se donnent les cours ?</span><span data-lang="nl">Waar vinden de lessen plaats?</span><span data-lang="en">Where are lessons held?</span></summary><p><span data-lang="fr">À Argayon (Nivelles), accessible depuis Braine-l'Alleud, Waterloo, Ittre, Genappe et Manage.</span><span data-lang="nl">Bij Argayon (Nivelles), bereikbaar vanuit Braine-l'Alleud, Waterloo, Ittre, Genappe en Manage.</span><span data-lang="en">At Argayon (Nivelles), accessible from Braine-l'Alleud, Waterloo, Ittre, Genappe and Manage.</span></p></details><details><summary><span data-lang="fr">Faut-il un niveau minimum ?</span><span data-lang="nl">Is er een minimumniveau?</span><span data-lang="en">Is there a minimum level?</span></summary><p><span data-lang="fr">Non. Le travail est adapté à ton niveau de départ et à tes objectifs.</span><span data-lang="nl">Nee. De training wordt aangepast aan je startniveau en doelen.</span><span data-lang="en">No. Training is adapted to your starting level and goals.</span></p></details><details><summary><span data-lang="fr">Puis-je m'inscrire sans partenaire / sans groupe ?</span><span data-lang="nl">Kan ik me zonder partner of groep inschrijven?</span><span data-lang="en">Can I sign up without a partner or group?</span></summary><p><span data-lang="fr">Oui, contacte Thomas pour trouver une formule et un groupe adaptés, selon les disponibilités.</span><span data-lang="nl">Ja, contacteer Thomas voor een passende formule en groep, afhankelijk van beschikbaarheid.</span><span data-lang="en">Yes, contact Thomas to find a suitable plan and group, subject to availability.</span></p></details><details><summary><span data-lang="fr">Le terrain est-il compris dans les tarifs ?</span><span data-lang="nl">Is het terrein inbegrepen in de tarieven?</span><span data-lang="en">Is court hire included in the prices?</span></summary><p><span data-lang="fr">Oui, le terrain est compris dans tous les tarifs affichés.</span><span data-lang="nl">Ja, het terrein is inbegrepen in alle vermelde tarieven.</span><span data-lang="en">Yes, court hire is included in all listed prices.</span></p></details><details><summary><span data-lang="fr">Comment se déroule le suivi après chaque séance ?</span><span data-lang="nl">Hoe verloopt de opvolging na elke les?</span><span data-lang="en">How does follow-up work after each session?</span></summary><p><span data-lang="fr">Tu reçois un retour personnalisé avec un point fort, un axe de vigilance et un objectif de travail prioritaire.</span><span data-lang="nl">Je krijgt persoonlijke feedback met een sterk punt, een aandachtspunt en een prioritair trainingsdoel.</span><span data-lang="en">You receive personalised feedback with a strength, an area to watch and a priority training goal.</span></p></details><details><summary><span data-lang="fr">En quelles langues les cours sont-ils donnés ?</span><span data-lang="nl">In welke talen worden de lessen gegeven?</span><span data-lang="en">What languages are lessons taught in?</span></summary><p><span data-lang="fr">En français, néerlandais ou anglais, selon ta préférence.</span><span data-lang="nl">In het Frans, Nederlands of Engels, naar jouw voorkeur.</span><span data-lang="en">In French, Dutch or English, depending on your preference.</span></p></details><details><summary><span data-lang="fr">Comment réserver une séance d'essai ou commander HWBT Sportswear ?</span><span data-lang="nl">Hoe boek ik een proefles of bestel ik HWBT Sportswear?</span><span data-lang="en">How do I book a trial or order HWBT Sportswear?</span></summary><p><span data-lang="fr">Contacte Thomas directement sur WhatsApp. Il confirme les disponibilités et les modalités.</span><span data-lang="nl">Contacteer Thomas rechtstreeks via WhatsApp. Hij bevestigt de beschikbaarheid en voorwaarden.</span><span data-lang="en">Contact Thomas directly on WhatsApp. He will confirm availability and details.</span></p></details></div></div></section>
+
   <!-- CONTACT -->
   <section class="section" id="contact">
     <div class="s-label reveal fr-only">Contact</div>
@@ -1257,6 +1219,8 @@ section[id]{scroll-margin-top:86px}
           <span class="fr-only">Me contacter sur WhatsApp</span>
           <span class="en-only">Contact me on WhatsApp</span>
         </a>
+        <div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div>
+        <div class="hub-card hub-practical"><h3><span data-lang="fr">Infos pratiques</span><span data-lang="nl">Praktische info</span><span data-lang="en">Practical information</span></h3><p>Argayon (Nivelles)<br>Vieux Chemin de Seneffe 21<br>1400 Nivelles, Belgique</p><div class="hub-actions"><a class="hub-btn" href="https://www.google.com/maps/search/?api=1&query=Argayon%2C%20Vieux%20Chemin%20de%20Seneffe%2021%2C%201400%20Nivelles%2C%20Belgique" target="_blank" rel="noopener noreferrer">Google Maps ↗</a><a class="hub-btn" href="https://www.waze.com/ul?q=Argayon%2C%20Vieux%20Chemin%20de%20Seneffe%2021%2C%201400%20Nivelles%2C%20Belgique&navigate=yes" target="_blank" rel="noopener noreferrer">Waze ↗</a></div></div>
       </div>
       <div>
         <div style="font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.38);margin-bottom:12px;display:flex;align-items:center;gap:6px" class="fr-only"><span>✦</span> ou remplis le formulaire joueur</div>
@@ -1268,8 +1232,7 @@ section[id]{scroll-margin-top:86px}
           <textarea class="c-input" id="f-goal" placeholder="Ton objectif en quelques mots... / Your goal in a few words..." style="resize:vertical;min-height:70px" required></textarea>
           <button type="submit" class="c-send fr-only">Envoyer ma demande</button>
           <button type="submit" class="c-send en-only">Send my request</button>
-          <div id="f-success" style="display:none;font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.6);text-align:center;padding:10px;border:1px solid rgba(196,158,80,.2)" class="fr-only">✓ Demande envoyée — je te réponds rapidement !</div>
-          <div id="f-success-en" style="display:none;font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.6);text-align:center;padding:10px;border:1px solid rgba(196,158,80,.2)" class="en-only">✓ Request sent — I'll get back to you quickly!</div>
+          <div id="f-success" style="display:none;color:#e3ba71;text-align:center;padding:10px;border:1px solid rgba(196,158,80,.2)" role="status"><span data-lang="fr">Vérifie ton message dans WhatsApp puis envoie-le.</span><span data-lang="nl">Controleer je bericht in WhatsApp en verstuur het.</span><span data-lang="en">Check your message in WhatsApp and send it.</span></div>
         </form>
       </div>
     </div>
@@ -1287,6 +1250,7 @@ section[id]{scroll-margin-top:86px}
     <div class="f-copy">© 2026 HWBT Academy — Belgium</div>
     <a href="confidentialite.html" style="font-size:11px;color:rgba(237,232,223,.52);text-decoration:none" class="fr-only">Confidentialité</a><a href="confidentialite.html" style="font-size:11px;color:rgba(237,232,223,.52);text-decoration:none" class="en-only">Privacy</a>
   </footer>
+<div class="hub-fixed" aria-label="Accès rapides"><a class="hub-btn" href="#tarifs"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a><a class="hub-btn primary" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20des%20informations%20sur%20HWBT%20Academy." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
 
 </div>
 
@@ -1408,6 +1372,7 @@ function setLang(l){
   document.getElementById('btn-nl').classList.toggle('active',l==='nl');
   document.getElementById('btn-en').classList.toggle('active',l==='en');
   document.documentElement.lang=l;
+  document.querySelectorAll('.hub-languages button').forEach(b=>b.setAttribute('aria-pressed',String(b.id==='btn-'+l)));
   localStorage.setItem('hwbt_site_lang',l);
   updateTicker(l);
 }
@@ -1464,11 +1429,6 @@ document.addEventListener('visibilitychange',()=>document.hidden?stopHeroCarouse
 showHeroSlide(0);
 startHeroCarousel();
 
-// Count up
-function countUp(el,target,dur){
-  let s=0,step=target/50;
-  const t=setInterval(()=>{s+=step;if(s>=target){s=target;clearInterval(t);}el.textContent=Math.round(s);},dur/50);
-}
 
 // Photos chargées depuis assets/img/
 function handleForm(e){
@@ -1488,27 +1448,11 @@ function handleForm(e){
   const msg=encodeURIComponent(msgText);
   window.open(`https://wa.me/32498088771?text=${msg}`,'_blank');
   document.getElementById('f-success').style.display='block';
-  document.getElementById('f-success-en').style.display='block';
   e.target.reset();
 }
 const d=new Date();
 const el=document.getElementById('cn-date-val');
 if(el) el.textContent=d.getDate().toString().padStart(2,'0')+'.'+(d.getMonth()+1).toString().padStart(2,'0')+'.'+d.getFullYear();
-
-// Hero counters
-setTimeout(()=>{
-  countUp(document.getElementById('s1'),4,600);
-  countUp(document.getElementById('s2'),12,800);
-  countUp(document.getElementById('s3'),36,1000);
-},900);
-
-// Stats row counters
-let h1=false;
-new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting&&!h1){h1=true;
-  countUp(document.getElementById('c1'),4,700);
-  countUp(document.getElementById('c2'),12,900);
-  countUp(document.getElementById('c3'),36,1100);
-}});},{threshold:.2}).observe(document.querySelector('.stats-row'));
 
 // Profile dots
 const colors=['rgba(196,80,80,.5)','rgba(196,158,80,.5)','rgba(80,160,100,.5)','rgba(80,120,200,.5)'];

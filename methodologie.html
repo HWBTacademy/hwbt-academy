@@ -6,12 +6,16 @@
 <meta name="description" content="Méthode HWBT — 4 piliers, Boussole, 12 profils joueurs et suivi personnalisé."/>
 <title>Méthode HWBT | HWBT Academy</title>
 <link rel="canonical" href="https://hwbtacademy.be/methodologie.html"/>
-<meta name="theme-color" content="#050505"/>
+<meta name="theme-color" content="#0B0B0F"/>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="La Méthode HWBT | HWBT Academy"/>
 <meta property="og:description" content="Découvre les quatre piliers, la Boussole HWBT et les profils joueurs qui structurent ta progression."/>
 <meta property="og:url" content="https://hwbtacademy.be/methodologie.html"/>
 <meta property="og:image" content="https://hwbtacademy.be/assets/img/og-hwbt.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="HWBT Academy — Hard Work Beats Talent"/>
+<meta property="og:locale" content="fr_BE"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="icon" href="assets/img/logo-hwbt-clean-v3.webp" type="image/webp"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -481,6 +485,7 @@ section[id]{scroll-margin-top:86px}
   .section{padding-left:16px;padding-right:16px}
 }
 </style>
+<link rel="stylesheet" href="assets/hub.css?v=1"/>
 </head>
 <body class="methodology-page">
 
@@ -488,282 +493,33 @@ section[id]{scroll-margin-top:86px}
 <!-- ⚠️ REMPLACE 32498088771 par ton vrai numéro WhatsApp sans + ni espaces — ex: 32478123456 -->
 <div class="lang-fr" id="site" style="opacity:1;position:relative;z-index:1">
 
-  <!-- LANG BAR -->
-  <div class="lang-bar">
-    <button class="lbtn active" id="btn-fr" onclick="setLang('fr')">FR</button>
-    <button class="lbtn" id="btn-nl" onclick="setLang('nl')">NL</button>
-    <button class="lbtn" id="btn-en" onclick="setLang('en')">EN</button>
-  </div>
-
-  <!-- NAV -->
-  <nav class="nav">
-    <ul class="nav-links">
-      <li><a href="index.html#histoire" class="fr-only">Mon histoire</a><a href="index.html#histoire" class="en-only">My story</a></li>
-      <li><a href="#methodologie" class="fr-only">Méthode HWBT</a><a href="#methodologie" class="en-only">HWBT Method</a></li>
-    </ul>
-    <!-- LOGO centré -->
-    <a class="nav-logo" href="index.html" aria-label="Accueil HWBT Academy">
-      <span class="brand-mini" aria-hidden="true"><img src="assets/img/logo-hwbt-transparent.png" alt=""/></span>
-    </a>
-    <div style="display:flex;align-items:center;gap:18px">
-      <ul class="nav-links">
-        <li><a href="index.html#tarifs" class="fr-only">Tarifs</a><a href="index.html#tarifs" class="en-only">Pricing</a></li>
-        <li><a href="index.html#shop">Shop</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-      <button class="nav-cta fr-only" onclick="window.location.href='index.html#contact'">Rejoindre</button>
-      <button class="nav-cta en-only" onclick="window.location.href='index.html#contact'">Join</button>
-      <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+  <nav class="nav hub-nav">
+    <div class="hub-brand"><a class="nav-logo" href="index.html" aria-label="HWBT Academy"><span class="brand-mini"><img src="assets/img/logo-hwbt-transparent.png" alt="HWBT Academy"/></span></a>
+      <div class="hub-languages" aria-label="Langues / Talen / Languages"><button class="lbtn active" id="btn-fr" onclick="setLang('fr')" type="button">FR</button><button class="lbtn" id="btn-nl" onclick="setLang('nl')" type="button">NL</button><button class="lbtn" id="btn-en" onclick="setLang('en')" type="button">EN</button></div>
     </div>
+    <ul class="nav-links"><li><a href="index.html#histoire"><span data-lang="fr">Mon histoire</span><span data-lang="nl">Mijn verhaal</span><span data-lang="en">My story</span></a></li><li><a href="#methodologie"><span data-lang="fr">Méthode HWBT</span><span data-lang="nl">HWBT-methode</span><span data-lang="en">HWBT Method</span></a></li><li><a href="index.html#tarifs"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a></li><li><a href="index.html#equipement"><span data-lang="fr">Équipement</span><span data-lang="nl">Uitrusting</span><span data-lang="en">Equipment</span></a></li><li><a href="index.html#contact">Contact</a></li></ul>
+    <div class="hub-nav-actions"><div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div><a class="hub-btn nav-cta" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20des%20informations%20sur%20HWBT%20Academy." target="_blank" rel="noopener">WhatsApp</a><button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
   </nav>
-
-  <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobile-menu">
     <button class="menu-close" type="button" onclick="closeMenu()" aria-label="Fermer le menu">×</button>
-    <div class="mobile-lang" aria-label="Choisir la langue">
-      <button type="button" onclick="setLang('fr');closeMenu()">FR</button>
-      <button type="button" onclick="setLang('nl');closeMenu()">NL</button>
-      <button type="button" onclick="setLang('en');closeMenu()">EN</button>
-    </div>
-    <a href="index.html#histoire" onclick="closeMenu()" class="fr-only">Mon histoire</a>
-    <a href="index.html#histoire" onclick="closeMenu()" class="en-only">My story</a>
-    <a href="#methodologie" onclick="closeMenu()" class="fr-only">Méthode HWBT</a>
-    <a href="#methodologie" onclick="closeMenu()" class="en-only">HWBT Method</a>
-    <a href="index.html#tarifs" onclick="closeMenu()" class="fr-only">Tarifs</a>
-    <a href="index.html#tarifs" onclick="closeMenu()" class="en-only">Pricing</a>
-    <a href="index.html#shop" onclick="closeMenu()">Shop</a>
+    <a href="index.html#histoire" onclick="closeMenu()"><span data-lang="fr">Mon histoire</span><span data-lang="nl">Mijn verhaal</span><span data-lang="en">My story</span></a>
+    <a href="#methodologie" onclick="closeMenu()"><span data-lang="fr">Méthode HWBT</span><span data-lang="nl">HWBT-methode</span><span data-lang="en">HWBT Method</span></a>
+    <a href="index.html#tarifs" onclick="closeMenu()"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a>
+    <a href="index.html#equipement" onclick="closeMenu()"><span data-lang="fr">Équipement</span><span data-lang="nl">Uitrusting</span><span data-lang="en">Equipment</span></a>
     <a href="index.html#contact" onclick="closeMenu()">Contact</a>
-    <button class="mm-cta fr-only" onclick="window.location.href='index.html#contact'">Demander une séance d'essai</button>
-    <button class="mm-cta en-only" onclick="window.location.href='index.html#contact'">Request a trial session</button>
+    <a href="racket-center/" onclick="closeMenu()">Macron Racket Center</a>
+    <div class="hub-socials"><a href="https://www.instagram.com/hwbt.padel.academy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a><a href="https://www.facebook.com/profile.php?id=61591181597524" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.6 1.8-1.6H18V2.5a21 21 0 0 0-3-.3c-3 0-5 1.8-5 5.1v2.2H7V13h3v9z"/></svg></a></div>
   </div>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="bracket tl"></div><div class="bracket tr"></div>
-    <div class="bracket bl"></div><div class="bracket br"></div>
-
-    <!-- ═══ LEFT ═══ -->
-    <div class="hero-left">
-      <div class="gold-slash gs1"></div>
-      <div class="gold-slash gs2"></div>
-      <div class="hero-eyebrow fr-only">Académie de Padel — Argayon (Nivelles)</div>
-      <div class="hero-eyebrow en-only">Padel Academy — Argayon (Nivelles)</div>
-      <div class="hero-logo-wrap">
-        <svg viewBox="0 0 210 56" style="height:52px;width:auto" aria-label="HWBT Academy">
-          <text x="105" y="40" text-anchor="middle" font-family="'Bebas Neue',sans-serif" font-size="48" fill="#ffffff" letter-spacing="4">HWBT</text>
-          <line x1="4" y1="45" x2="206" y2="45" stroke="#c49e50" stroke-width="1.3"/>
-          <text x="105" y="55" text-anchor="middle" font-family="'Bebas Neue',sans-serif" font-size="10" fill="#c49e50" letter-spacing="8">ACADEMY</text>
-        </svg>
-      </div>
-      <h1 class="hero-motto fr-only">Coaching padel basé sur ton profil, ta méthode et ta progression mesurable.</h1>
-      <h1 class="hero-motto en-only">Padel coaching built on your profile, your method and measurable progress.</h1>
-      <div class="hero-desc fr-only">Tu viens avec ton niveau. On identifie ton profil, tes priorités de travail et ton plan de progression. Séance après séance, tu sais exactement quoi améliorer — et pourquoi.</div>
-      <div class="hero-desc en-only">You bring your level. We identify your profile, your work priorities and your progress plan. Session after session, you know exactly what to improve — and why.</div>
-      <div class="hero-btns">
-        <button class="btn-gold fr-only" onclick="window.location.href='index.html#contact'">Demander une séance d'essai</button>
-        <button class="btn-gold en-only" onclick="window.location.href='index.html#contact'">Request a trial session</button>
-        <button class="btn-ghost fr-only" onclick="window.location.href='quiz.html'">Faire le test de personnalité express →</button>
-        <button class="btn-ghost en-only" onclick="window.location.href='quiz.html'">Take the express personality test →</button>
-      </div>
-      <div class="hero-scroll">
-        <div class="hs-txt">scroll</div>
-        <div class="hs-line"></div>
-      </div>
-    </div>
-
-    <!-- ═══ RIGHT — Carnet vivant ═══ -->
-    <div class="hero-right">
-      <div class="notebook-paper"></div>
-      <div class="spiral-holes">
-        <div class="hole"></div><div class="hole"></div><div class="hole"></div>
-        <div class="hole"></div><div class="hole"></div><div class="hole"></div>
-        <div class="hole"></div><div class="hole"></div><div class="hole"></div>
-      </div>
-      <div class="spine-label"><span>HWBT ACADEMY — CARNET DU COMPÉTITEUR</span></div>
-
-      <!-- Tactical animated layer -->
-      <div class="tac-layer">
-        <svg width="100%" height="100%" viewBox="0 0 420 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-          <!-- Court top-view watermark animé -->
-          <g opacity=".1">
-            <rect x="150" y="360" width="230" height="140" fill="none" stroke="#c49e50" stroke-width="1" class="draw-path"/>
-            <line x1="150" y1="430" x2="380" y2="430" stroke="#c49e50" stroke-width=".9" class="draw-path-2"/>
-            <line x1="265" y1="360" x2="265" y2="500" stroke="#c49e50" stroke-width=".5" style="stroke-dasharray:140;stroke-dashoffset:140;animation:drawPath 1.2s .6s ease forwards"/>
-          </g>
-          <text x="152" y="355" font-family="Caveat,cursive" font-size="10" fill="rgba(196,158,80,.2)" style="animation:floatNote 4s 2.2s infinite">vue de dessus ↓</text>
-          <!-- Flèches tactiques animées -->
-          <g opacity=".18">
-            <path d="M165,378 Q198,395 215,428" stroke="#c49e50" stroke-width="1.1" fill="none" style="stroke-dasharray:70;stroke-dashoffset:70;animation:drawPath 1s 1.2s ease forwards"/>
-            <polygon points="213,425 219,433 207,432" fill="#c49e50" style="opacity:0;animation:popIn .3s 2.1s forwards"/>
-            <path d="M365,378 Q332,395 315,428" stroke="#c49e50" stroke-width="1.1" fill="none" style="stroke-dasharray:70;stroke-dashoffset:70;animation:drawPath 1s 1.4s ease forwards"/>
-            <polygon points="317,425 311,433 323,432" fill="#c49e50" style="opacity:0;animation:popIn .3s 2.3s forwards"/>
-            <text x="158" y="394" font-family="Caveat,cursive" font-size="14" fill="#c49e50" style="opacity:0;animation:popIn .3s 1s forwards">x</text>
-            <text x="356" y="394" font-family="Caveat,cursive" font-size="14" fill="#c49e50" style="opacity:0;animation:popIn .3s 1.2s forwards">x</text>
-            <circle cx="265" cy="430" r="4.5" fill="none" stroke="#c49e50" stroke-width="1" style="opacity:0;animation:popIn .4s 1.7s forwards"/>
-          </g>
-          <!-- Mini compass -->
-          <g opacity=".09" transform="translate(340,18)">
-            <circle cx="36" cy="36" r="32" fill="none" stroke="#c49e50" stroke-width=".8" class="draw-path-3"/>
-            <line x1="36" y1="6" x2="36" y2="66" stroke="#c49e50" stroke-width=".5" style="stroke-dasharray:60;stroke-dashoffset:60;animation:drawPath 1s .5s ease forwards"/>
-            <line x1="6" y1="36" x2="66" y2="36" stroke="#c49e50" stroke-width=".5" style="stroke-dasharray:60;stroke-dashoffset:60;animation:drawPath 1s .7s ease forwards"/>
-            <text x="32" y="4" font-family="Caveat,cursive" font-size="7" fill="#c49e50">N</text>
-            <text x="68" y="39" font-family="Caveat,cursive" font-size="7" fill="#c49e50">E</text>
-            <text x="32" y="74" font-family="Caveat,cursive" font-size="7" fill="#c49e50">S</text>
-            <text x="0" y="39" font-family="Caveat,cursive" font-size="7" fill="#c49e50">O</text>
-            <text x="22" y="39" font-family="Caveat,cursive" font-size="8" fill="#c49e50">HWBT</text>
-          </g>
-          <!-- Notes manuscrites flottantes -->
-          <text x="8" y="250" font-family="Caveat,cursive" font-size="10" fill="rgba(196,158,80,.1)" style="animation:floatNote 5s 1s infinite">répétition → automatisme ✓</text>
-          <text x="230" y="300" font-family="Caveat,cursive" font-size="9" fill="rgba(196,158,80,.08)" style="animation:floatNote 4.5s 1.5s infinite">lire · anticiper · décider</text>
-          <text x="8" y="530" font-family="Caveat,cursive" font-size="10" fill="rgba(196,158,80,.09)" style="animation:floatNote 5s 2s infinite">focus sous pression ✓</text>
-          <!-- Cursor clignotant -->
-          <rect x="8" y="8" width="1.5" height="14" fill="#c49e50" opacity=".4" style="animation:blinkCursor 1.2s infinite"/>
-        </svg>
-      </div>
-
-      <!-- Carnet content -->
-      <div class="carnet-content">
-        <div class="cn-header">
-          <div class="cn-title">
-            <div class="c-dot"></div>
-            <span class="fr-only">Carnet du Compétiteur</span>
-            <span class="en-only">Competitor's Notebook</span>
-          </div>
-          <div class="cn-date" id="cn-date-val"></div>
-        </div>
-
-        <!-- Stats 3 cols -->
-        <div class="cn-stats">
-          <div class="cn-stat"><div class="cn-stat-n" id="s1">0</div><div class="cn-stat-l fr-only">Piliers</div><div class="cn-stat-l en-only">Pillars</div></div>
-          <div class="cn-stat"><div class="cn-stat-n" id="s2">0</div><div class="cn-stat-l fr-only">Profils</div><div class="cn-stat-l en-only">Profiles</div></div>
-          <div class="cn-stat"><div class="cn-stat-n" id="s3">0</div><div class="cn-stat-l fr-only">Aspects</div><div class="cn-stat-l en-only">Aspects</div></div>
-        </div>
-
-        <div class="cn-divider">
-          <div class="cn-divider-line"></div>
-          <div class="cn-divider-txt fr-only">schéma tactique</div>
-          <div class="cn-divider-txt en-only">tactical diagram</div>
-          <div class="cn-divider-line"></div>
-        </div>
-
-        <!-- Court tactique animé -->
-        <div class="tac-court-wrap">
-          <div class="tac-court-label fr-only">position offensive</div>
-          <div class="tac-court-label en-only">offensive position</div>
-          <svg viewBox="0 0 320 110" width="100%" aria-hidden="true">
-            <rect x="8" y="6" width="304" height="98" fill="none" stroke="rgba(196,158,80,.22)" stroke-width=".9"/>
-            <line x1="8" y1="55" x2="312" y2="55" stroke="rgba(196,158,80,.35)" stroke-width="1.1"/>
-            <line x1="160" y1="6" x2="160" y2="104" stroke="rgba(196,158,80,.08)" stroke-width=".5"/>
-            <line x1="8" y1="28" x2="312" y2="28" stroke="rgba(196,158,80,.1)" stroke-width=".5"/>
-            <line x1="8" y1="82" x2="312" y2="82" stroke="rgba(196,158,80,.1)" stroke-width=".5"/>
-            <!-- Players -->
-            <text x="52" y="24" font-family="Caveat,cursive" font-size="15" fill="rgba(196,158,80,.7)" style="opacity:0;animation:popIn .4s .9s forwards">x</text>
-            <text x="254" y="24" font-family="Caveat,cursive" font-size="15" fill="rgba(196,158,80,.7)" style="opacity:0;animation:popIn .4s 1.1s forwards">x</text>
-            <!-- Arrows -->
-            <path d="M58,20 Q90,34 122,51" stroke="rgba(196,158,80,.4)" stroke-width="1" fill="none" style="stroke-dasharray:80;stroke-dashoffset:80;animation:drawPath 1s .6s ease forwards"/>
-            <polygon points="120,48 126,54 114,53" fill="rgba(196,158,80,.4)" style="opacity:0;animation:popIn .3s 1.5s forwards"/>
-            <path d="M260,20 Q228,34 198,51" stroke="rgba(196,158,80,.4)" stroke-width="1" fill="none" style="stroke-dasharray:80;stroke-dashoffset:80;animation:drawPath 1s .8s ease forwards"/>
-            <polygon points="200,48 194,54 206,53" fill="rgba(196,158,80,.4)" style="opacity:0;animation:popIn .3s 1.7s forwards"/>
-            <!-- Ball -->
-            <circle cx="160" cy="55" r="4" fill="none" stroke="rgba(196,158,80,.5)" stroke-width="1" style="opacity:0;animation:popIn .4s 1.3s forwards"/>
-            <!-- Return -->
-            <path d="M122,59 Q100,74 80,90" stroke="rgba(196,158,80,.2)" stroke-width=".8" fill="none" stroke-dasharray="3,2" style="stroke-dasharray:50;stroke-dashoffset:50;animation:drawPath 1s 1.9s ease forwards"/>
-            <path d="M198,59 Q220,74 240,90" stroke="rgba(196,158,80,.2)" stroke-width=".8" fill="none" stroke-dasharray="3,2" style="stroke-dasharray:50;stroke-dashoffset:50;animation:drawPath 1s 2.1s ease forwards"/>
-            <text x="12" y="102" font-family="Caveat,cursive" font-size="8" fill="rgba(196,158,80,.28)">équipe A</text>
-            <text x="264" y="102" font-family="Caveat,cursive" font-size="8" fill="rgba(196,158,80,.28)">équipe B</text>
-          </svg>
-        </div>
-
-        <div class="cn-divider">
-          <div class="cn-divider-line"></div>
-          <div class="cn-divider-txt">boucle hwbt</div>
-          <div class="cn-divider-line"></div>
-        </div>
-
-        <!-- Loop 4 steps -->
-        <div class="cn-loop">
-          <div class="cn-step"><div class="cn-step-n">01</div><div class="cn-step-name fr-only">Comprendre</div><div class="cn-step-name en-only">Understand</div></div>
-          <div class="cn-step"><div class="cn-step-n">02</div><div class="cn-step-name fr-only">S'entraîner</div><div class="cn-step-name en-only">Train</div></div>
-          <div class="cn-step"><div class="cn-step-n">03</div><div class="cn-step-name fr-only">Valider</div><div class="cn-step-name en-only">Validate</div></div>
-          <div class="cn-step"><div class="cn-step-n">04</div><div class="cn-step-name fr-only">Évoluer</div><div class="cn-step-name en-only">Evolve</div></div>
-        </div>
-
-        <div class="cn-annot fr-only">La performance commence par les bons choix.</div>
-        <div class="cn-annot en-only">Performance starts with the right choices.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TICKER -->
-  <div class="ticker"><div class="ticker-inner" id="tick"></div></div>
-
-  <!-- HISTOIRE -->
-  <section class="section" id="histoire">
-    <div class="s-label reveal fr-only">Mon histoire</div>
-    <div class="s-label reveal en-only">My story</div>
-    <h2 class="s-title reveal fr-only">Du terrain<br>à la méthode</h2>
-    <h2 class="s-title reveal en-only">From the court<br>to the method</h2>
-    <div class="hist-grid reveal">
-      <div>
-        <!-- PHOTO THOMAS -->
-        <div style="margin-bottom:22px;position:relative;overflow:hidden;border:1px solid rgba(196,158,80,.15);background:#0d0c0a;aspect-ratio:4/3">
-          <img src="assets/img/thomas.webp" alt="Thomas Demarbaix — HWBT Academy" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"/>
-          <div style="position:absolute;bottom:0;left:0;right:0;padding:10px 12px;background:linear-gradient(to top,rgba(8,7,6,.85),transparent)">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:2px;color:#ede8df">Thomas Demarbaix</div>
-            <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.55)" class="fr-only">Coach HWBT Academy · Argayon (Nivelles)</div>
-            <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.55)" class="en-only">HWBT Academy Coach · Argayon (Nivelles)</div>
-          </div>
-          <div style="position:absolute;top:8px;left:8px;width:14px;height:14px;border-top:1px solid rgba(196,158,80,.4);border-left:1px solid rgba(196,158,80,.4)"></div>
-          <div style="position:absolute;top:8px;right:8px;width:14px;height:14px;border-top:1px solid rgba(196,158,80,.4);border-right:1px solid rgba(196,158,80,.4)"></div>
-          <div style="position:absolute;bottom:8px;left:8px;width:14px;height:14px;border-bottom:1px solid rgba(196,158,80,.4);border-left:1px solid rgba(196,158,80,.4)"></div>
-          <div style="position:absolute;bottom:8px;right:8px;width:14px;height:14px;border-bottom:1px solid rgba(196,158,80,.4);border-right:1px solid rgba(196,158,80,.4)"></div>
-        </div>
-        <div class="hist-quote fr-only">LE TRAVAIL ACHARNÉ EST LA <span>SEULE</span> MÉTHODE.</div>
-        <div class="hist-quote en-only">HARD WORK IS THE <span>ONLY</span> METHOD.</div>
-      </div>
-      <div>
-        <div class="hist-body fr-only">
-          <p>Je m'appelle Thomas Demarbaix. Mon parcours a commencé sur les parquets de volley et les courts de tennis, où j'ai développé un goût prononcé pour ce qui ne se voit pas : la précision des déplacements, le sens du timing et la lecture du jeu.</p>
-          <p>En découvrant le padel, j'ai retrouvé cette alliance parfaite entre rythme effréné et intelligence tactique. Un sport où le duo prime — la technique seule ne suffit pas sans structure solide.</p>
-          <p>Constat simple : la plupart des joueurs ont la motivation, mais manquent de méthode. En s'éparpillant, ils stagnent. HWBT est né pour répondre à ça. Mon objectif ? Transformer ton énergie en plan d'action structuré pour bâtir un jeu stable, efficace et réfléchi. Je coache à Argayon (Nivelles). Les cours peuvent être donnés en français, en néerlandais ou en anglais, selon la langue dans laquelle tu te sens le plus à l'aise.</p>
-        </div>
-        <div class="hist-body en-only">
-          <p>My name is Thomas Demarbaix. My journey started on volleyball courts and tennis courts, where I developed a sharp sense for what you can't see: movement precision, timing, and reading the game.</p>
-          <p>When I discovered padel, I found that perfect blend of pace and tactical intelligence — a sport where the duo comes first. Technique alone isn't enough without solid structure behind it.</p>
-          <p>Simple observation: most players have motivation, but lack method. Scattered effort leads to stagnation. HWBT was born to fix that. My goal? Turn your energy into a structured action plan to build a stable, efficient, intelligent game. I coach at Argayon (Nivelles). Lessons are available in French, Dutch or English, whichever language makes you feel most comfortable.</p>
-        </div>
-        <div class="hist-sign">— Thomas Demarbaix</div>
-        <div class="loop-card" style="margin-top:18px">
-          <div class="lc-head"><div class="lc-dot"></div>
-            <div class="lc-title fr-only">La boucle HWBT</div>
-            <div class="lc-title en-only">The HWBT loop</div>
-          </div>
-          <div class="lc-steps">
-            <div class="ls"><div class="ls-n">01</div><div><div class="ls-name fr-only">Comprendre</div><div class="ls-name en-only">Understand</div><div class="ls-desc fr-only">Connaître son jeu, ses forces, ses zones de travail</div><div class="ls-desc en-only">Know your game, strengths and work zones</div></div></div>
-            <div class="ls"><div class="ls-n">02</div><div><div class="ls-name fr-only">S'entraîner</div><div class="ls-name en-only">Train</div><div class="ls-desc fr-only">Travailler avec méthode et intention</div><div class="ls-desc en-only">Work with method and intention</div></div></div>
-            <div class="ls"><div class="ls-n">03</div><div><div class="ls-name fr-only">Valider</div><div class="ls-name en-only">Validate</div><div class="ls-desc fr-only">Tester sous pression en match</div><div class="ls-desc en-only">Test under match pressure</div></div></div>
-            <div class="ls"><div class="ls-n">04</div><div><div class="ls-name fr-only">Évoluer</div><div class="ls-name en-only">Evolve</div><div class="ls-desc fr-only">Intégrer, ajuster, recommencer</div><div class="ls-desc en-only">Integrate, adjust, restart</div></div></div>
-          </div>
-        </div>
-        <div class="annot fr-only">La performance commence par les bons choix.</div>
-        <div class="annot en-only">Performance starts with the right choices.</div>
-      </div>
-    </div>
-  </section>
-
   <!-- INTRO MÉTHODOLOGIE — visible sur la page dédiée -->
-  <section class="section methodology-intro" id="methodologie">
+  <section class="section methodology-intro hub-section" id="methodologie"><div class="hub-method-intro"><div>
     <div class="s-label fr-only">Méthode HWBT</div>
     <div class="s-label en-only">HWBT Method</div>
-    <h1 class="s-title fr-only">Comprendre ton jeu.<br>Construire ta progression.</h1>
-    <h1 class="s-title en-only">Understand your game.<br>Build your progress.</h1>
+    <h1 class="s-title"><span data-lang="fr">Comprendre ton jeu. Construire ta progression.</span><span data-lang="nl">Begrijp je spel. Bouw aan je vooruitgang.</span><span data-lang="en">Understand your game. Build your progress.</span></h1>
     <div class="hist-body fr-only" style="max-width:720px"><p>Cette page rassemble la méthode HWBT en profondeur : les quatre piliers, la Boussole, les douze profils joueurs et le système de suivi. Avance à ton rythme et découvre ce qui structure réellement ta progression.</p></div>
     <div class="hist-body en-only" style="max-width:720px"><p>This page explores the HWBT method in depth: the four pillars, the Compass, the twelve player profiles and the tracking system. Explore at your own pace and discover what truly structures your progress.</p></div>
     <a class="method-cta fr-only" href="index.html">← Retour à l'accueil</a>
-    <a class="method-cta en-only" href="index.html">← Back to home</a>
-  </section>
+    <a class="method-cta en-only" href="index.html">← Back to home</a></div><img src="assets/img/hero-carousel-2.webp" alt="Thomas et un jeune joueur sur le terrain de padel" fetchpriority="high"/></div></section>
 
   <!-- PILLARS -->
   <section class="section" id="methode">
@@ -778,9 +534,9 @@ section[id]{scroll-margin-top:86px}
       <div class="pillar"><div class="p-big">P</div><div class="p-idx fr-only">Pilier 04</div><div class="p-idx en-only">Pillar 04</div><div class="p-name fr-only">Physique</div><div class="p-name en-only">Physical</div><div class="p-bar"></div><div class="p-desc fr-only">Mobilité, explosivité et récupération optimisée pour le padel haute intensité.</div><div class="p-desc en-only">Mobility, explosiveness and recovery for high-intensity padel.</div><div class="p-note">mobilité + récupération</div></div>
     </div>
     <div class="stats-row reveal">
-      <div class="sb"><span class="sb-n" id="c1">0</span><div class="sb-l fr-only">Piliers structurants</div><div class="sb-l en-only">Structural pillars</div></div>
-      <div class="sb"><span class="sb-n" id="c2">0</span><div class="sb-l fr-only">Profils joueurs</div><div class="sb-l en-only">Player profiles</div></div>
-      <div class="sb"><span class="sb-n" id="c3">0</span><div class="sb-l fr-only">Aspects mesurés</div><div class="sb-l en-only">Aspects measured</div></div>
+      <div class="sb"><span class="sb-n" id="c1">4</span><div class="sb-l fr-only">Piliers structurants</div><div class="sb-l en-only">Structural pillars</div></div>
+      <div class="sb"><span class="sb-n" id="c2">12</span><div class="sb-l fr-only">Profils joueurs</div><div class="sb-l en-only">Player profiles</div></div>
+      <div class="sb"><span class="sb-n" id="c3">36</span><div class="sb-l fr-only">Aspects mesurés</div><div class="sb-l en-only">Aspects measured</div></div>
     </div>
     <a class="method-cta fr-only" href="methodologie.html">Découvrir toute la méthodologie →</a>
     <a class="method-cta en-only" href="methodologie.html">Explore the full methodology →</a>
@@ -857,57 +613,6 @@ section[id]{scroll-margin-top:86px}
   </section>
 
   <!-- POUR QUI -->
-  <section class="section" id="pour-qui">
-    <div class="s-label reveal fr-only">Pour quel joueur ?</div>
-    <div class="s-label reveal en-only">Who is it for?</div>
-    <h2 class="s-title reveal fr-only">C'est fait pour toi si...</h2>
-    <h2 class="s-title reveal en-only">It's for you if...</h2>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px" class="reveal">
-      <div style="border:1px solid rgba(196,158,80,.1);padding:22px 16px;background:#0d0c0a;transition:border-color .2s,transform .2s" onmouseenter="this.style.borderColor='rgba(196,158,80,.35)';this.style.transform='translateY(-3px)'" onmouseleave="this.style.borderColor='rgba(196,158,80,.1)';this.style.transform='translateY(0)'">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:rgba(196,158,80,.4);margin-bottom:10px">01</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="fr-only">Débutant</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="en-only">Beginner</div>
-        <div style="height:1px;background:rgba(196,158,80,.1);margin-bottom:10px"></div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="fr-only">Apprendre les bases sans prendre de mauvaises habitudes. Poser des fondations solides dès le départ.</div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="en-only">Learn the basics without building bad habits. Set solid foundations from day one.</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="fr-only">bases solides dès le début</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="en-only">solid foundations from the start</div>
-      </div>
-      <div style="border:1px solid rgba(196,158,80,.1);padding:22px 16px;background:#0d0c0a;transition:border-color .2s,transform .2s" onmouseenter="this.style.borderColor='rgba(196,158,80,.35)';this.style.transform='translateY(-3px)'" onmouseleave="this.style.borderColor='rgba(196,158,80,.1)';this.style.transform='translateY(0)'">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:rgba(196,158,80,.4);margin-bottom:10px">02</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="fr-only">Intermédiaire</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="en-only">Intermediate</div>
-        <div style="height:1px;background:rgba(196,158,80,.1);margin-bottom:10px"></div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="fr-only">Construire un jeu plus stable et plus intelligent. Comprendre pourquoi tu stagues et comment débloquer ta progression.</div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="en-only">Build a more stable and intelligent game. Understand why you stagnate and how to unlock your progression.</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="fr-only">sortir du plateau</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="en-only">break through the plateau</div>
-      </div>
-      <div style="border:1px solid rgba(196,158,80,.45);padding:22px 16px;background:#0f0e0b;transition:border-color .2s,transform .2s;position:relative" onmouseenter="this.style.transform='translateY(-3px)'" onmouseleave="this.style.transform='translateY(0)'">
-        <div style="position:absolute;top:-1px;left:14px;font-family:'Caveat',cursive;font-size:11px;background:#c49e50;color:#0c0b09;padding:2px 7px" class="fr-only">Populaire</div>
-        <div style="position:absolute;top:-1px;left:14px;font-family:'Caveat',cursive;font-size:11px;background:#c49e50;color:#0c0b09;padding:2px 7px" class="en-only">Popular</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:rgba(196,158,80,.4);margin-bottom:10px;margin-top:8px">03</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="fr-only">Compétiteur</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px" class="en-only">Competitor</div>
-        <div style="height:1px;background:rgba(196,158,80,.15);margin-bottom:10px"></div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="fr-only">Gérer la pression, les choix tactiques et les matchs importants. Transformer le travail en résultats concrets en tournoi.</div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="en-only">Manage pressure, tactical choices and important matches. Turn work into real tournament results.</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="fr-only">mental + tactique compétition</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="en-only">mental + competition tactics</div>
-      </div>
-      <div style="border:1px solid rgba(196,158,80,.1);padding:22px 16px;background:#0d0c0a;transition:border-color .2s,transform .2s" onmouseenter="this.style.borderColor='rgba(196,158,80,.35)';this.style.transform='translateY(-3px)'" onmouseleave="this.style.borderColor='rgba(196,158,80,.1)';this.style.transform='translateY(0)'">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:rgba(196,158,80,.4);margin-bottom:10px">04</div>
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1.5px;color:#ede8df;margin-bottom:10px">Duo</div>
-        <div style="height:1px;background:rgba(196,158,80,.1);margin-bottom:10px"></div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="fr-only">Améliorer la communication, les positions et les automatismes. Jouer vraiment ensemble, pas juste côte à côte.</div>
-        <div style="font-size:11px;line-height:1.65;color:rgba(237,232,223,.58)" class="en-only">Improve communication, positioning and automatisms. Actually play together, not just side by side.</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="fr-only">complémentarité + automatismes</div>
-        <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.3);margin-top:8px" class="en-only">complementarity + automatisms</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 12 PROFILS -->
   <section class="section" id="profils">
     <div class="s-label reveal fr-only">Boussole HWBT</div>
     <div class="s-label reveal en-only">HWBT Compass</div>
@@ -1054,97 +759,6 @@ section[id]{scroll-margin-top:86px}
     </div>
   </section>
 
-  <!-- TARIFS -->
-  <section class="section" id="tarifs">
-    <div class="s-label reveal fr-only">Tarifs</div>
-    <div class="s-label reveal en-only">Pricing</div>
-    <h2 class="s-title reveal fr-only">Choisis ta formule</h2>
-    <h2 class="s-title reveal en-only">Choose your plan</h2>
-    <p class="pricing-intro reveal fr-only">Des cours structurés pour les joueurs qui souhaitent progresser avec sérieux et se préparer progressivement à la compétition, dans un cadre bienveillant adapté à chacun.</p>
-    <p class="pricing-intro reveal en-only">Structured lessons for players who want to progress with purpose and gradually prepare for competition, in a supportive environment adapted to each individual.</p>
-    <div class="private-course reveal"><strong class="fr-only">Cours particulier</strong><strong class="en-only">Private lesson</strong><span class="fr-only">Sur demande</span><span class="en-only">On request</span></div>
-    <div class="pricing reveal">
-      <div class="pc"><div class="pc-type">1 × 1 h 30 / <span class="fr-only">semaine</span><span class="en-only">week</span></div><div class="pc-price">300€*</div><div class="pc-unit fr-only">10 cours / période</div><div class="pc-unit en-only">10 lessons / period</div></div>
-      <div class="pc feat"><div class="pc-type">2 × 1 h 30 / <span class="fr-only">semaine</span><span class="en-only">week</span></div><div class="pc-price">500€*</div><div class="pc-unit fr-only">20 cours / période</div><div class="pc-unit en-only">20 lessons / period</div></div>
-      <div class="pc"><div class="pc-type fr-only">Créneaux proposés</div><div class="pc-type en-only">Available time slots</div><ul class="pc-slots"><li class="fr-only">Lundi 16 h 30 – 18 h 00</li><li class="en-only">Monday 4:30–6:00 pm</li><li class="fr-only">Jeudi 16 h 30 – 18 h 00</li><li class="en-only">Thursday 4:30–6:00 pm</li><li class="fr-only">Vendredi 16 h 30 – 18 h 00</li><li class="en-only">Friday 4:30–6:00 pm</li><li class="fr-only">Samedi matin</li><li class="en-only">Saturday morning</li><li class="fr-only">Dimanche matin</li><li class="en-only">Sunday morning</li></ul></div>
-    </div>
-    <div class="pricing-periods reveal fr-only"><strong>Saison 2026–2027</strong><br><strong>Période 1</strong> 21/09 – 13/12 &nbsp;·&nbsp; <strong>Période 2</strong> 04/01 – 28/03 &nbsp;·&nbsp; <strong>Période 3</strong> 29/03 – 20/06<br><strong>Lieu :</strong> Argayon (Nivelles) · Horaire à convenir.<br>* Tarifs indicatifs, à confirmer lors de l'inscription.</div>
-    <div class="pricing-periods reveal en-only"><strong>2026–2027 season</strong><br><strong>Period 1</strong> 21/09 – 13/12 &nbsp;·&nbsp; <strong>Period 2</strong> 04/01 – 28/03 &nbsp;·&nbsp; <strong>Period 3</strong> 29/03 – 20/06<br><strong>Location:</strong> Argayon (Nivelles) · Schedule to be agreed.<br>* Indicative prices, confirmed upon registration.</div>
-  </section>
-
-  <!-- OUTILS HWBT -->
-  <section class="section" id="shop">
-    <div class="s-label reveal fr-only">Shop</div>
-    <div class="s-label reveal en-only">Shop</div>
-    <h2 class="s-title reveal fr-only">T-shirts HWBT</h2>
-    <h2 class="s-title reveal en-only">HWBT T-shirts</h2>
-    <div class="shop-grid reveal">
-
-
-      <!-- T-shirt 1 -->
-      <div class="shop-item">
-        <div class="shop-name fr-only">T-shirt #1</div>
-        <div class="shop-name en-only">T-shirt #1</div>
-        <div class="shop-slogan fr-only">Blade × HWBT Academy</div>
-        <div class="shop-slogan en-only">Blade × HWBT Academy</div>
-        <div style="position:relative;border:1px solid rgba(196,158,80,.12);margin-bottom:12px;background:rgba(10,9,7,.5);aspect-ratio:1;overflow:hidden">
-          <img src="assets/img/tshirt1.webp" alt="T-shirt #1 — Blade × HWBT Academy" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"/>
-          <div style="position:absolute;top:6px;left:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;top:6px;right:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;left:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;right:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-        </div>
-        <div class="shop-price fr-only">15€</div>
-        <div class="shop-price en-only">15€</div>
-        <div class="shop-note fr-only">Personnalisation Blade · Couleurs HWBT</div>
-        <div class="shop-note en-only">Blade customization · HWBT colors</div>
-        <div class="shop-note" style="margin-top:6px"><span style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.35)">Noir · Or · Blanc cassé</span></div>
-      </div>
-
-      <!-- T-shirt 2 -->
-      <div class="shop-item">
-        <div class="shop-name fr-only">T-shirt #2</div>
-        <div class="shop-name en-only">T-shirt #2</div>
-        <div class="shop-slogan fr-only">Blade × HWBT Academy</div>
-        <div class="shop-slogan en-only">Blade × HWBT Academy</div>
-        <div style="position:relative;border:1px solid rgba(196,158,80,.12);margin-bottom:12px;background:rgba(10,9,7,.5);aspect-ratio:1;overflow:hidden">
-          <img src="assets/img/tshirt2.webp" alt="T-shirt #2 — Blade × HWBT Academy" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"/>
-          <div style="position:absolute;top:6px;left:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;top:6px;right:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;left:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;right:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-        </div>
-        <div class="shop-price fr-only">15€</div>
-        <div class="shop-price en-only">15€</div>
-        <div class="shop-note fr-only">Personnalisation Blade · Couleurs HWBT</div>
-        <div class="shop-note en-only">Blade customization · HWBT colors</div>
-        <div class="shop-note" style="margin-top:6px"><span style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.35)">Noir · Or · Blanc cassé</span></div>
-      </div>
-
-      <!-- T-shirt 3 -->
-      <div class="shop-item">
-        <div class="shop-name fr-only">T-shirt #3</div>
-        <div class="shop-name en-only">T-shirt #3</div>
-        <div class="shop-slogan fr-only">Blade × HWBT Academy</div>
-        <div class="shop-slogan en-only">Blade × HWBT Academy</div>
-        <div style="position:relative;border:1px solid rgba(196,158,80,.12);margin-bottom:12px;background:rgba(10,9,7,.5);aspect-ratio:1;overflow:hidden">
-          <img src="assets/img/tshirt3.webp" alt="T-shirt #3 — Blade × HWBT Academy" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block"/>
-          <div style="position:absolute;top:6px;left:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;top:6px;right:6px;width:10px;height:10px;border-top:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;left:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-left:1px solid rgba(196,158,80,.3)"></div>
-          <div style="position:absolute;bottom:6px;right:6px;width:10px;height:10px;border-bottom:1px solid rgba(196,158,80,.3);border-right:1px solid rgba(196,158,80,.3)"></div>
-        </div>
-        <div class="shop-price fr-only">15€</div>
-        <div class="shop-price en-only">15€</div>
-        <div class="shop-note fr-only">Personnalisation Blade · Couleurs HWBT</div>
-        <div class="shop-note en-only">Blade customization · HWBT colors</div>
-        <div class="shop-note" style="margin-top:6px"><span style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.35)">Noir · Or · Blanc cassé</span></div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PREUVE / CE QUE TU REÇOIS -->
   <section class="section" id="apres-seance">
     <div class="s-label reveal fr-only">Après chaque séance</div>
     <div class="s-label reveal en-only">After each session</div>
@@ -1232,53 +846,7 @@ section[id]{scroll-margin-top:86px}
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="s-label reveal fr-only">Contact</div>
-    <div class="s-label reveal en-only">Contact</div>
-    <h2 class="s-title reveal fr-only">Rejoins<br>l'académie</h2>
-    <h2 class="s-title reveal en-only">Join the<br>academy</h2>
-    <div class="contact-grid reveal">
-      <div>
-        <div class="c-sub fr-only">Explique-moi ton niveau et ton objectif. Réponse rapide. Du concret. Mon rôle : t'aider à comprendre ton jeu, pas seulement corriger ton geste.</div>
-        <div class="c-sub en-only">Tell me your level and your goal. Fast reply. No fluff. My role: help you understand your game, not just correct your technique.</div>
-        <!-- Thomas block -->
-        <div style="border:1px solid rgba(196,158,80,.1);padding:16px;background:rgba(14,13,10,.6);margin-bottom:16px">
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
-            <div style="width:38px;height:38px;border-radius:50%;border:1px solid rgba(196,158,80,.3);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:14px;color:#c49e50;flex-shrink:0">TD</div>
-            <div>
-              <div style="font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1.5px;color:#ede8df">Thomas Demarbaix</div>
-              <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.45)" class="fr-only">Coach HWBT Academy · Argayon (Nivelles)</div>
-              <div style="font-family:'Caveat',cursive;font-size:11px;color:rgba(196,158,80,.45)" class="en-only">HWBT Academy Coach · Argayon (Nivelles)</div>
-            </div>
-          </div>
-          <div style="font-size:13px;line-height:1.75;color:rgba(237,232,223,.58)" class="fr-only">Ancien joueur de tennis et volley, passionné par la lecture du jeu, la progression mentale et le travail structuré. Je donne cours en français, en néerlandais et en anglais.</div>
-          <div style="font-size:13px;line-height:1.75;color:rgba(237,232,223,.58)" class="en-only">Former tennis and volleyball player, passionate about reading the game, mental progress and structured work. I teach in French, Dutch and English.</div>
-        </div>
-        <!-- WhatsApp CTA primary -->
-        <a href="https://wa.me/32498088771?text=Bonjour%20Thomas%2C%20je%20voudrais%20rejoindre%20HWBT%20Academy." target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:13px;background:#c49e50;color:#0c0b09;font-family:'Inter',sans-serif;font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;text-decoration:none;margin-bottom:8px;transition:opacity .2s" onmouseenter="this.style.opacity='.85'" onmouseleave="this.style.opacity='1'">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span class="fr-only">Me contacter sur WhatsApp</span>
-          <span class="en-only">Contact me on WhatsApp</span>
-        </a>
-      </div>
-      <div>
-        <div style="font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.38);margin-bottom:12px;display:flex;align-items:center;gap:6px" class="fr-only"><span>✦</span> ou remplis le formulaire joueur</div>
-        <div style="font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.38);margin-bottom:12px;display:flex;align-items:center;gap:6px" class="en-only"><span>✦</span> or fill in the player form</div>
-        <form class="c-form" onsubmit="handleForm(event)">
-          <input class="c-input" type="text" id="f-name" placeholder="Prénom / First name" autocomplete="given-name" required/>
-          <input class="c-input" type="email" id="f-email" placeholder="Email (facultatif)" autocomplete="email"/>
-          <input class="c-input" type="tel" id="f-phone" placeholder="WhatsApp / Téléphone"/>
-          <textarea class="c-input" id="f-goal" placeholder="Ton objectif en quelques mots... / Your goal in a few words..." style="resize:vertical;min-height:70px" required></textarea>
-          <button type="submit" class="c-send fr-only">Envoyer ma demande</button>
-          <button type="submit" class="c-send en-only">Send my request</button>
-          <div id="f-success" style="display:none;font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.6);text-align:center;padding:10px;border:1px solid rgba(196,158,80,.2)" class="fr-only">✓ Demande envoyée — je te réponds rapidement !</div>
-          <div id="f-success-en" style="display:none;font-family:'Caveat',cursive;font-size:13px;color:rgba(196,158,80,.6);text-align:center;padding:10px;border:1px solid rgba(196,158,80,.2)" class="en-only">✓ Request sent — I'll get back to you quickly!</div>
-        </form>
-      </div>
-    </div>
-  </section>
-
+  <section class="section hub-section" id="contact-final"><div class="hub-wrap"><h2 class="s-title"><span data-lang="fr">Prêt à progresser ?</span><span data-lang="nl">Klaar om vooruit te gaan?</span><span data-lang="en">Ready to progress?</span></h2><p class="hub-copy"><span data-lang="fr">Parlons de ton jeu, de ton niveau et de tes objectifs.</span><span data-lang="nl">Laten we praten over je spel, niveau en doelen.</span><span data-lang="en">Let's talk about your game, level and goals.</span></p><div class="hub-actions hub-social-row"><a class="hub-btn primary" href="index.html#contact"><span data-lang="fr">Contacter Thomas</span><span data-lang="nl">Contacteer Thomas</span><span data-lang="en">Contact Thomas</span></a><a class="hub-btn" href="index.html#tarifs"><span data-lang="fr">Voir les tarifs</span><span data-lang="nl">Bekijk de tarieven</span><span data-lang="en">View pricing</span></a><a class="hub-btn" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20d%C3%A9couvrir%20la%20m%C3%A9thode%20HWBT." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></section>
   <!-- FOOTER -->
   <footer class="footer">
     <div class="brand-mini" role="img" aria-label="HWBT Academy"><img src="assets/img/logo-hwbt-transparent.png" alt="" loading="lazy" decoding="async"/></div>
@@ -1286,6 +854,7 @@ section[id]{scroll-margin-top:86px}
     <div class="f-copy">© 2026 HWBT Academy — Belgium</div>
     <a href="confidentialite.html" style="font-size:11px;color:rgba(237,232,223,.52);text-decoration:none" class="fr-only">Confidentialité</a><a href="confidentialite.html" style="font-size:11px;color:rgba(237,232,223,.52);text-decoration:none" class="en-only">Privacy</a>
   </footer>
+<div class="hub-fixed" aria-label="Accès rapides"><a class="hub-btn" href="index.html#tarifs"><span data-lang="fr">Tarifs</span><span data-lang="nl">Tarieven</span><span data-lang="en">Pricing</span></a><a class="hub-btn primary" href="https://wa.me/32498088771?text=Salut%20Thomas%2C%20je%20voudrais%20des%20informations%20sur%20HWBT%20Academy." target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
 
 </div>
 
@@ -1401,6 +970,7 @@ function setLang(l){
   document.getElementById('btn-nl').classList.toggle('active',l==='nl');
   document.getElementById('btn-en').classList.toggle('active',l==='en');
   document.documentElement.lang=l;
+  document.querySelectorAll('.hub-languages button').forEach(b=>b.setAttribute('aria-pressed',String(b.id==='btn-'+l)));
   localStorage.setItem('hwbt_site_lang',l);
   updateTicker(l);
 }
@@ -1423,51 +993,11 @@ function updateTicker(lang='fr'){
 }
 setLang(localStorage.getItem('hwbt_site_lang')||'fr');
 
-// Count up
-function countUp(el,target,dur){
-  let s=0,step=target/50;
-  const t=setInterval(()=>{s+=step;if(s>=target){s=target;clearInterval(t);}el.textContent=Math.round(s);},dur/50);
-}
 
 // Photos chargées depuis assets/img/
-function handleForm(e){
-  e.preventDefault();
-  const name=document.getElementById('f-name').value;
-  const email=document.getElementById('f-email').value;
-  const phone=document.getElementById('f-phone').value;
-  const goal=document.getElementById('f-goal').value;
-  const contact=[email,phone].filter(Boolean).join(' / ');
-  // Ouvre WhatsApp avec le message pré-rempli
-  const currentLang=document.documentElement.lang||'fr';
-  const msgText=currentLang==='nl'
-    ? `Hallo Thomas,\nIk ben ${name}.\nDoel: ${goal}${contact?'\nContact: '+contact:''}`
-    : currentLang==='en'
-      ? `Hello Thomas,\nMy name is ${name}.\nGoal: ${goal}${contact?'\nContact: '+contact:''}`
-      : `Bonjour Thomas,\nJe m'appelle ${name}.\nObjectif : ${goal}${contact?'\nContact : '+contact:''}`;
-  const msg=encodeURIComponent(msgText);
-  window.open(`https://wa.me/32498088771?text=${msg}`,'_blank');
-  document.getElementById('f-success').style.display='block';
-  document.getElementById('f-success-en').style.display='block';
-  e.target.reset();
-}
 const d=new Date();
 const el=document.getElementById('cn-date-val');
 if(el) el.textContent=d.getDate().toString().padStart(2,'0')+'.'+(d.getMonth()+1).toString().padStart(2,'0')+'.'+d.getFullYear();
-
-// Hero counters
-setTimeout(()=>{
-  countUp(document.getElementById('s1'),4,600);
-  countUp(document.getElementById('s2'),12,800);
-  countUp(document.getElementById('s3'),36,1000);
-},900);
-
-// Stats row counters
-let h1=false;
-new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting&&!h1){h1=true;
-  countUp(document.getElementById('c1'),4,700);
-  countUp(document.getElementById('c2'),12,900);
-  countUp(document.getElementById('c3'),36,1100);
-}});},{threshold:.2}).observe(document.querySelector('.stats-row'));
 
 // Profile dots
 const colors=['rgba(196,80,80,.5)','rgba(196,158,80,.5)','rgba(80,160,100,.5)','rgba(80,120,200,.5)'];

@@ -1,0 +1,94 @@
+:root{--bg:#0B0B0F;--gold:#C79A3B;--text:#fff;--bronze:#A67C52}
+body,.section,.section:nth-of-type(even){background:var(--bg);color:var(--text)}
+.lang-fr [data-lang]:not([data-lang="fr"]),.lang-nl [data-lang]:not([data-lang="nl"]),.lang-en [data-lang]:not([data-lang="en"]){display:none!important}
+.nav.hub-nav{top:0;display:flex;justify-content:space-between;gap:20px;height:auto;min-height:76px;padding:10px clamp(12px,3vw,40px);background:#0B0B0F;position:sticky}
+.hub-brand,.hub-nav-actions,.hub-languages,.hub-socials{display:flex;align-items:center;gap:8px}
+.hub-brand{flex-shrink:0;gap:12px}
+.hub-nav .nav-logo{width:112px;height:53px;flex-shrink:0}
+.hub-nav .brand-mini{width:100%;height:100%}
+.hub-languages{border-left:1px solid #A67C5266;padding-left:9px;gap:3px}
+.hub-languages .lbtn{font:600 12px Inter,sans-serif;letter-spacing:0;padding:8px 6px;color:#ddd;border:0;min-height:36px}
+.hub-languages .active{color:#e6bc6c;background:#C79A3B16}
+.hub-nav .nav-links{gap:clamp(12px,2vw,24px);align-items:center}
+.hub-nav .nav-links a{font:600 13px Inter,sans-serif;color:#eee}
+.hub-nav-actions{gap:8px!important}
+.hub-socials a:not(.hub-btn){display:grid;place-items:center;width:34px;height:36px;color:#e5c28a;text-decoration:none}
+.hero-socials{margin-top:16px;flex-wrap:wrap}
+.hero-socials .hub-btn{min-height:40px}
+.mobile-menu .hub-socials a{font-size:16px}
+.hub-card:has(.hub-racket){align-items:stretch}
+.hub-grid.two .hub-photo{object-fit:contain;background:#121216}
+.hub-socials svg{width:20px;height:20px;fill:currentColor}
+.hub-nav .burger{flex-shrink:0}
+.hub-wrap{max-width:1320px;margin:auto}
+.hub-grid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hub-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hub-card{background:#121216;border:1px solid #A67C5255;padding:clamp(18px,2.4vw,32px);min-width:0;display:flex;flex-direction:column;gap:14px}
+.hub-card h3,.hub-subtitle{font:400 clamp(25px,3vw,38px)/1.08 'Bebas Neue',sans-serif;letter-spacing:.03em;color:#fff}
+.hub-card p,.hub-copy,.hub-card li,.hub-faq p,.hub-table{font:400 16px/1.65 Inter,sans-serif;color:#dedde0}
+.hub-card ul{padding-left:20px}
+.hub-kicker{font:600 12px/1.5 Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#e3ba71}
+.hub-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.hub-btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:12px 15px;min-height:44px;border:1px solid #C79A3B99;color:#e3ba71;text-decoration:none;font:600 13px/1.35 Inter,sans-serif;transition:background .2s}
+.hub-btn.primary{background:#C79A3B;color:#0B0B0F}
+.hub-btn:hover{background:#A67C5233;color:#fff}
+.hub-btn.primary:hover{background:#deb364;color:#0B0B0F}
+.hub-btn:focus-visible,.hub-nav a:focus-visible,.hub-nav button:focus-visible,.hub-faq summary:focus-visible{outline:2px solid #e6bc6c;outline-offset:3px}
+.hub-band{padding:16px 20px;border-left:3px solid #C79A3B;background:#C79A3B12;color:#f0d7aa;font:500 15px/1.6 Inter,sans-serif;margin:0 0 24px}
+.hub-offer{display:flex;flex-direction:column;gap:6px;border-top:1px solid #A67C5244;padding:15px 0}
+.hub-price{color:#e3ba71;font:400 40px/1 'Bebas Neue',sans-serif}
+.hub-offer .hub-btn{align-self:flex-start;margin-top:8px}
+.hub-table{border-collapse:collapse;width:100%;max-width:650px;margin-top:14px}
+.hub-table th,.hub-table td{text-align:left;padding:10px 14px;border-bottom:1px solid #A67C5244}
+.hub-table th{color:#e3ba71;font-weight:600}
+.hub-subtitle{margin-top:28px;margin-bottom:12px}
+.hub-photo{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 55%;display:block}
+.hub-racket{width:100%;height:200px;object-fit:contain;background:#17171b;display:block}
+.hub-card .hub-photo{border:1px solid #A67C5233}
+.hub-faq details{border-bottom:1px solid #A67C5255;padding:16px 0}
+.hub-faq summary{font:600 16px/1.5 Inter,sans-serif;color:#fff;cursor:pointer}
+.hub-faq p{padding:12px 0 4px;max-width:80ch}
+.hub-practical{margin-top:24px}
+.hub-fixed{display:none}
+.hub-section .s-title{margin-bottom:24px}
+.hub-note{margin:18px 0 24px}
+.hub-social-row{margin-top:18px}
+.hub-method-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.hub-method-intro img{width:100%;max-height:420px;object-fit:cover;object-position:center 55%;border:1px solid #A67C5255}
+.methodology-page .methodology-intro{display:block}
+#shop-hwbt{scroll-margin-top:100px}
+@media(max-width:1050px){
+ .hub-nav .nav-links,.hub-nav .nav-cta{display:none!important}
+ .hub-nav .burger{display:flex;width:44px;height:44px;align-items:center;justify-content:center}
+}
+@media(max-width:768px){
+ .nav.hub-nav{min-height:68px;gap:6px;padding:6px 10px}
+ .hub-brand{gap:6px}
+ .hub-nav .nav-logo{width:88px;height:48px}
+ .hub-languages{padding-left:5px;gap:0}
+ .hub-languages .lbtn{padding:7px 5px}
+.hub-nav .hub-socials{display:flex;gap:0}
+.hub-nav .hub-socials a{width:26px;height:36px}
+.hub-nav .hub-socials svg{width:18px;height:18px}
+.hub-nav-actions{gap:2px!important}
+.home-page .hero-left{padding-top:clamp(245px,68vw,390px);background:linear-gradient(180deg,transparent 0%,transparent 19%,#0B0B0Faa 40%,#0B0B0F 63%)}
+.home-page .hero-eyebrow{justify-content:flex-start;text-shadow:0 2px 6px #000}
+.home-page .hero-motto,.home-page .hero-desc{text-shadow:0 2px 6px #000}
+.home-page .hero-eyebrow,.home-page .hero-photo-title,.home-page .hero-motto,.home-page .hero-desc,.home-page .hero-btns{opacity:1;animation:none}
+.home-page .hero-scroll{display:none}
+.home-page .hero-socials{justify-content:flex-start}
+ .hub-grid,.hub-grid.two,.hub-method-intro{grid-template-columns:1fr}
+ .hub-card{gap:12px}
+ .hub-card .hub-btn{width:100%}
+ .hub-fixed{position:fixed;display:grid;grid-template-columns:1fr 1fr;gap:8px;bottom:0;left:0;right:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#0B0B0F;border-top:1px solid #A67C5277;z-index:199}
+ body{padding-bottom:calc(65px + env(safe-area-inset-bottom))}
+ .hub-section.section{padding:48px 16px}
+ .hub-section .s-title{font-size:clamp(38px,10vw,56px);margin-bottom:24px}
+ .hub-racket{height:190px}
+ .hub-method-intro img{max-height:280px}
+}
+@media(max-width:350px){.hub-nav .nav-logo{width:78px}.hub-languages .lbtn{padding-inline:4px}.hub-nav .hub-socials a{width:24px}}
+.shop-note{font-size:13px;color:#dedde0}
+.shop-order{font-size:12px;min-height:44px}
+.hub-method-intro .s-title{line-height:1.04}
+@media(prefers-reduced-motion:reduce){.hub-btn{transition:none}}
