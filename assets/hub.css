@@ -17,6 +17,17 @@ body,.section,.section:nth-of-type(even){background:var(--bg);color:var(--text)}
 .hero-socials .hub-btn{min-height:40px}
 .mobile-menu .hub-socials a{font-size:16px}
 .hub-card:has(.hub-racket){align-items:stretch}
+.hub-test-section{margin:48px 0;scroll-margin-top:100px}
+.hub-test-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0}
+.hub-test-card{padding:16px;gap:10px}
+.hub-test-card .hub-racket{height:210px}
+.hub-test-card h3{font-size:clamp(23px,2.1vw,32px)}
+.hub-test-card .hub-test-level,.hub-test-card .hub-test-spec{font-size:13px;line-height:1.55}
+.hub-test-card .hub-test-spec{color:#e3ba71}
+.hub-test-card .hub-btn{margin-top:auto}
+@media(max-width:1150px){.hub-test-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:768px){.hub-test-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hub-test-card{padding:12px}.hub-test-card .hub-racket{height:170px}.hub-test-card .hub-btn{font-size:12px;padding:10px 6px}}
+@media(max-width:360px){.hub-test-grid{grid-template-columns:1fr}.hub-test-card .hub-racket{height:215px}}
 .hub-grid.two .hub-photo{object-fit:contain;background:#121216}
 .hub-socials svg{width:20px;height:20px;fill:currentColor}
 .hub-nav .burger{flex-shrink:0}
