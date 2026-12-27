@@ -229,6 +229,7 @@ const court=mountCourt($('living-court'),{
   requestTrial:ids=>{
     for(const id of ids)selections.essai.add(id);
     requestType='essai';renderSelection();
+    window.hwbtAnalytics?.track('whatsapp_click','racket-center');
     window.open(whatsAppRequest('essai',ids.map(id=>rackets.find(r=>r.id===id).name)),'_blank','noopener,noreferrer');
   }
 });
